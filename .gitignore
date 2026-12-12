@@ -1,0 +1,8 @@
+# Local working drafts & unused source assets
+gemini-code-*.md
+Gemini_Generated_Image_*
+nature-hub-org-chart.html
+assets/nature-hub-logo.jpg
+assets/nature-hub-conceptual-model.jpg
+.DS_Store
+Thumbs.db

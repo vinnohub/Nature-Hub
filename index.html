@@ -1,0 +1,4187 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سند استراتژی و چارت سازمانی شرکت Nature Hub | هلدینگ طبیعت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Exact Brand Palette extracted from tabiatsabz.ir */
+      --tabiat-green: #639C01;
+      --tabiat-green-hover: #8EC038;
+      --tabiat-green-dark: #477000;
+      --tabiat-forest: #266627;
+      --tabiat-deep: #011607;
+      --tabiat-tint-lime: #F0FDDA;
+      --tabiat-tint-soft: #D3E6C6;
+      --tabiat-bg-sage: #EEF3EE;
+      --tabiat-bg-cream: #F4F5ED;
+      --tabiat-gold: #CE9000;
+      --tabiat-gold-bright: #F3BE43;
+      --tabiat-gold-tint: #FFF8E6;
+      --tabiat-red: #D9000D;
+      --tabiat-red-tint: #FFF0F1;
+      --tabiat-ink: #161616;
+      --tabiat-heading: #333834;
+      --tabiat-body: #565C65;
+      --tabiat-muted: #7A7A7A;
+      --tabiat-border: #DCE4D8;
+      --tabiat-white: #FFFFFF;
+      --shadow-sm: 0 2px 10px rgba(1, 22, 7, 0.05);
+      --shadow-md: 0 8px 26px rgba(1, 22, 7, 0.08);
+      --shadow-lg: 0 14px 36px rgba(38, 102, 39, 0.14);
+      --radius-card: 16px;
+      --radius-sm: 12px;
+      --radius-pill: 999px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Vazirmatn', 'IRANSans', 'Segoe UI', Tahoma, sans-serif;
+      background-color: var(--tabiat-bg-cream);
+      color: var(--tabiat-ink);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-family: 'Vazirmatn', 'Segoe UI', system-ui, sans-serif;
+    }
+
+    .brand-bold {
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      letter-spacing: 0.15px;
+    }
+
+    .brand-bold-light {
+      font-weight: 900;
+      color: var(--tabiat-gold-bright);
+      letter-spacing: 0.15px;
+    }
+
+    /* Clean, Frameless Signature Brand Typography for Headings (No Boxes/Borders) */
+    .brand-title-hub {
+      font-family: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      background: linear-gradient(120deg, #0D4A22 0%, #009A56 55%, #477000 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+    }
+
+    .brand-title-ventures {
+      font-family: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      background: linear-gradient(120deg, #477000 0%, #639C01 60%, #CE9000 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+    }
+
+    .brand-title-dark {
+      font-family: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      background: linear-gradient(120deg, #FFFFFF 0%, #F3BE43 55%, #A6E86E 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+    }
+
+    .logo-nav-transparent {
+      height: 44px;
+      width: auto;
+      display: block;
+      flex-shrink: 0;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.25));
+    }
+
+    .hero-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 14px;
+    }
+
+    .logo-hero-transparent {
+      height: 100px;
+      width: auto;
+      display: block;
+      flex-shrink: 0;
+      object-fit: contain;
+      filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.32));
+    }
+
+    .logo-inline-transparent {
+      height: 40px;
+      width: auto;
+      display: block;
+      flex-shrink: 0;
+      object-fit: contain;
+    }
+
+    .logo-footer-transparent {
+      height: 52px;
+      width: auto;
+      display: block;
+      flex-shrink: 0;
+      object-fit: contain;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ==================== STICKY NAVBAR ==================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(1, 22, 7, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+      color: var(--tabiat-white);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--tabiat-green) 0%, var(--tabiat-forest) 100%);
+      border: 1.5px solid rgba(243, 190, 67, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(99, 156, 1, 0.35);
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--tabiat-white);
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--tabiat-green);
+      color: var(--tabiat-white);
+      border-color: var(--tabiat-green);
+    }
+
+    .btn-primary:hover {
+      background: var(--tabiat-green-hover);
+      border-color: var(--tabiat-green-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--tabiat-white);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--tabiat-gold-bright);
+      color: var(--tabiat-gold-bright);
+    }
+
+    /* ==================== HERO BANNER (TOP CENTERED) ==================== */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, var(--tabiat-deep) 0%, #0d2e14 50%, var(--tabiat-forest) 100%);
+      color: var(--tabiat-white);
+      padding: 46px 0 50px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(99, 156, 1, 0.28), transparent 45%),
+        radial-gradient(circle at 80% 70%, rgba(243, 190, 67, 0.16), transparent 42%);
+      pointer-events: none;
+    }
+
+    .hero-center-lockup {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 3.8vw, 44px);
+      font-weight: 900;
+      line-height: 1.3;
+      margin: 0;
+      color: var(--tabiat-white);
+    }
+
+    .hero p {
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 660px;
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .hero-chip {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .hero-chip strong { color: var(--tabiat-gold-bright); }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      backdrop-filter: blur(6px);
+    }
+
+    .stat-card .label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 3px;
+    }
+
+    .stat-card .value {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--tabiat-white);
+    }
+
+    .stat-card .value .accent { color: var(--tabiat-gold-bright); }
+
+    .stat-card .meta {
+      font-size: 12px;
+      color: #CBE896;
+      margin-top: 2px;
+    }
+
+    .hero-wave {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
+      height: 36px;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .hero-wave svg { width: 100%; height: 100%; display: block; }
+
+    /* ==================== COMMON SECTIONS ==================== */
+    .section { padding: 36px 0; }
+    .section-white {
+      background: var(--tabiat-white);
+      border-top: 1px solid var(--tabiat-border);
+      border-bottom: 1px solid var(--tabiat-border);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .section-title {
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      position: relative;
+      padding-bottom: 9px;
+    }
+
+    .section-title::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 58px;
+      height: 4px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, var(--tabiat-gold) 0%, var(--tabiat-green) 100%);
+    }
+
+    .section-desc {
+      font-size: 13.5px;
+      color: var(--tabiat-body);
+      margin-top: 6px;
+      max-width: 780px;
+    }
+
+    /* ==================== STRATEGY & GOALS SECTION ==================== */
+    .vision-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .vision-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-right: 5px solid var(--tabiat-green);
+      border-radius: var(--radius-card);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .vision-card.gold-border { border-right-color: var(--tabiat-gold); }
+
+    .vision-card h3 {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .vision-card p {
+      font-size: 13.5px;
+      color: var(--tabiat-body);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .pillar-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .pillar-card.p1 { border-top: 4px solid var(--tabiat-green); }
+    .pillar-card.p2 { border-top: 4px solid var(--tabiat-forest); }
+    .pillar-card.p3 { border-top: 4px solid var(--tabiat-gold); }
+
+    .pillar-card h4 {
+      font-size: 15.5px;
+      font-weight: 900;
+      color: var(--tabiat-ink);
+      margin: 6px 0 4px;
+    }
+
+    .pillar-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--tabiat-body);
+    }
+
+    .pillar-list li {
+      position: relative;
+      padding-right: 16px;
+    }
+
+    .pillar-list li::before {
+      content: "•";
+      position: absolute;
+      right: 0;
+      color: var(--tabiat-green);
+      font-weight: 900;
+      font-size: 16px;
+      line-height: 1.2;
+    }
+
+    .pillar-kpi {
+      background: var(--tabiat-bg-sage);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--tabiat-forest);
+    }
+
+    /* ==================== BADGES ==================== */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 11.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .badge-holding {
+      background: rgba(217, 0, 13, 0.18);
+      color: #FFD7D9;
+      border: 1px solid rgba(255, 215, 217, 0.35);
+    }
+
+    .badge-holding-light {
+      background: #E7F1E7;
+      color: var(--tabiat-forest);
+      border: 1px solid #BDD6BE;
+    }
+
+    .badge-umbrella {
+      background: rgba(243, 190, 67, 0.22);
+      color: var(--tabiat-gold-bright);
+      border: 1px solid rgba(243, 190, 67, 0.45);
+    }
+
+    .badge-p1 {
+      background: var(--tabiat-green);
+      color: var(--tabiat-white);
+    }
+
+    .badge-p2 {
+      background: var(--tabiat-tint-lime);
+      color: var(--tabiat-green-dark);
+      border: 1px solid #A8D456;
+    }
+
+    .badge-advisory {
+      background: #E8F4FF;
+      color: #0E4D8A;
+      border: 1px solid #B5D6F6;
+    }
+
+    .badge-staff {
+      background: var(--tabiat-gold-tint);
+      color: #9A6B00;
+      border: 1px solid #EBC66C;
+    }
+
+    .badge-future {
+      background: var(--tabiat-bg-sage);
+      color: var(--tabiat-body);
+      border: 1px solid #CFD9CC;
+    }
+
+    .status-filled {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 11.5px;
+      font-weight: 800;
+      background: #E6F7D4;
+      color: #266627;
+      border: 1px solid #9BD15E;
+    }
+
+    .status-filled::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--tabiat-green);
+    }
+
+    .status-open {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 11.5px;
+      font-weight: 800;
+      background: var(--tabiat-red-tint);
+      color: #B0000A;
+      border: 1px dashed #E89AA0;
+    }
+
+    .status-open::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--tabiat-red);
+    }
+
+    .status-tbc {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #F1F3F0;
+      color: #5E665F;
+      border: 1px dashed #C2CBC1;
+    }
+
+    /* ==================== CONTROLS TOOLBAR ==================== */
+    .toolbar {
+      background: var(--tabiat-white);
+      border: 1px solid var(--tabiat-border);
+      border-radius: var(--radius-card);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .filter-pill {
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--tabiat-border);
+      background: var(--tabiat-bg-sage);
+      color: var(--tabiat-heading);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--tabiat-green);
+      color: var(--tabiat-forest);
+    }
+
+    .filter-pill.active {
+      background: var(--tabiat-green);
+      border-color: var(--tabiat-green);
+      color: var(--tabiat-white);
+      box-shadow: 0 4px 12px rgba(99, 156, 1, 0.25);
+    }
+
+    .toolbar-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .toggle-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--tabiat-heading);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle-switch input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--tabiat-green);
+      cursor: pointer;
+    }
+
+    /* Legend */
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--tabiat-body);
+      margin-bottom: 16px;
+      padding: 0 4px;
+    }
+
+    .legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .legend-item { display: inline-flex; align-items: center; gap: 7px; }
+    .line-sample { display: inline-block; width: 22px; height: 0; }
+    .line-solid-green { border-top: 3px solid var(--tabiat-green); }
+    .line-dashed-gold { border-top: 3px dashed var(--tabiat-gold); }
+    .line-solid-muted { border-top: 2.5px solid #B6C4B2; }
+
+    /* ==================== ORG CHART CANVAS ==================== */
+    .chart-shell {
+      background: var(--tabiat-white);
+      border: 1px solid var(--tabiat-border);
+      border-radius: 20px;
+      padding: 26px 22px 28px;
+      box-shadow: var(--shadow-md);
+      overflow-x: auto;
+    }
+
+    .chart-canvas {
+      min-width: 1060px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .node-card {
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, opacity 0.22s ease;
+    }
+
+    .node-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .node-card.selected {
+      box-shadow: 0 0 0 3px rgba(99, 156, 1, 0.32), var(--shadow-md);
+    }
+
+    .node-dimmed {
+      opacity: 0.22;
+      filter: grayscale(0.6);
+    }
+
+    /* LEVEL 0: HOLDING */
+    .holding-layer {
+      width: 100%;
+      background: linear-gradient(180deg, #F3F8F1 0%, #FAFBF6 100%);
+      border: 2px solid #C6D9C3;
+      border-radius: 20px;
+      padding: 16px 18px 18px;
+    }
+
+    .holding-layer-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #C6D9C3;
+    }
+
+    .holding-layer-title {
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dot-red {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--tabiat-red);
+      box-shadow: 0 0 0 3px rgba(217, 0, 13, 0.15);
+    }
+
+    .holding-top-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .node-holding-ceo {
+      width: 560px;
+      background: linear-gradient(135deg, #011607 0%, #143B1B 60%, #266627 100%);
+      color: var(--tabiat-white);
+      border: 2.5px solid var(--tabiat-gold-bright);
+      border-radius: 18px;
+      padding: 15px 22px;
+      text-align: center;
+      box-shadow: 0 10px 26px rgba(1, 22, 7, 0.18);
+    }
+
+    .node-holding-ceo h2 {
+      font-size: 17.5px;
+      font-weight: 900;
+      margin: 5px 0 3px;
+    }
+
+    .node-holding-ceo .ceo-sub {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .node-holding-ceo .ceo-sub strong { color: var(--tabiat-gold-bright); }
+
+    .holding-bus {
+      position: relative;
+      width: 100%;
+      height: 26px;
+    }
+
+    .holding-bus-h {
+      position: absolute;
+      top: 11px;
+      right: 16.5%;
+      left: 16.5%;
+      height: 2.5px;
+      background: #9AB898;
+    }
+
+    .holding-bus-v-center {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 3px;
+      height: 26px;
+      background: var(--tabiat-green);
+    }
+
+    .holding-bus-v-right {
+      position: absolute;
+      top: 11px;
+      right: 16.5%;
+      width: 2.5px;
+      height: 15px;
+      background: #9AB898;
+    }
+
+    .holding-bus-v-left {
+      position: absolute;
+      top: 11px;
+      left: 16.5%;
+      width: 2.5px;
+      height: 15px;
+      background: #9AB898;
+    }
+
+    .holding-peers-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .holding-peer-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid #C8DAC5;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .holding-hub-bridge {
+      background: linear-gradient(180deg, rgba(99, 156, 1, 0.12) 0%, rgba(240, 253, 218, 0.9) 100%);
+      border: 2px solid var(--tabiat-green);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 5px;
+    }
+
+    .bridge-pill {
+      background: var(--tabiat-green);
+      color: var(--tabiat-white);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 12px;
+      border-radius: var(--radius-pill);
+    }
+
+    .bridge-text {
+      font-size: 12px;
+      color: var(--tabiat-forest);
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .mini-tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+    }
+
+    .mini-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      background: var(--tabiat-bg-sage);
+      color: var(--tabiat-forest);
+      border: 1px solid #D5E2D4;
+    }
+
+    .v-line-green { width: 3px; background: var(--tabiat-green); }
+    .v-line-muted { width: 2.5px; background: #B6C4B2; }
+
+    .connector-arrow {
+      width: 0;
+      height: 0;
+      border-left: 7px solid transparent;
+      border-right: 7px solid transparent;
+      border-top: 9px solid var(--tabiat-green);
+    }
+
+    /* LEVEL 1: NATURE HUB SUBSIDIARY COMPANY */
+    .company-frame {
+      width: 100%;
+      border: 2px solid var(--tabiat-green);
+      border-radius: 22px;
+      background: linear-gradient(180deg, #FBFEF7 0%, #FFFFFF 100%);
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .company-frame-header {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #CBE0B8;
+    }
+
+    .node-board {
+      width: 100%;
+      max-width: 820px;
+      background: linear-gradient(180deg, #F5FAF2 0%, #EEF4EC 100%);
+      border: 1.5px solid #B5CBB2;
+      border-radius: 16px;
+      padding: 12px 16px;
+      text-align: center;
+    }
+
+    .node-board-title {
+      font-size: 13.5px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      margin-bottom: 10px;
+    }
+
+    .board-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .board-mini-member {
+      background: var(--tabiat-white);
+      border: 1px solid #D5E2D3;
+      border-radius: 12px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: right;
+    }
+
+    .board-mini-member.chairman {
+      border: 2px solid var(--tabiat-gold);
+      background: linear-gradient(135deg, #07200D 0%, #1C4A22 100%);
+      color: var(--tabiat-white);
+      box-shadow: 0 4px 14px rgba(1, 22, 7, 0.16);
+    }
+
+    .board-mini-member.chairman .person-name {
+      color: var(--tabiat-white);
+    }
+
+    .board-mini-member.chairman .person-role {
+      color: var(--tabiat-gold-bright) !important;
+    }
+
+    .avatar-sm {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--tabiat-green);
+      flex-shrink: 0;
+      background: var(--tabiat-bg-sage);
+    }
+
+    .avatar-sm.gold-ring {
+      border-color: var(--tabiat-gold);
+    }
+
+    .avatar-hero {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--tabiat-gold-bright);
+      flex-shrink: 0;
+    }
+
+    /* Executive Board Section */
+    .board-showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .board-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: 18px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .board-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--tabiat-green);
+    }
+
+    .board-card.chairman-card {
+      border: 2px solid var(--tabiat-gold-bright);
+      background: linear-gradient(145deg, var(--tabiat-deep) 0%, #103518 55%, var(--tabiat-forest) 100%);
+      color: var(--tabiat-white);
+      box-shadow: 0 12px 30px rgba(1, 22, 7, 0.18);
+    }
+
+    .board-card.chairman-card h3 {
+      color: var(--tabiat-white);
+    }
+
+    .board-card.chairman-card .board-role {
+      color: var(--tabiat-gold-bright);
+    }
+
+    .board-card.chairman-card p {
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .board-card.chairman-card .avatar-lg {
+      width: 100px;
+      height: 100px;
+      border: 3.5px solid var(--tabiat-gold-bright);
+      box-shadow: 0 8px 22px rgba(243, 190, 67, 0.28);
+    }
+
+    .board-card.ceo-card {
+      border: 2px solid var(--tabiat-green);
+      background: linear-gradient(180deg, #F6FDE9 0%, #FFFFFF 100%);
+    }
+
+    .board-card.member-board-card {
+      border-top: 4px solid var(--tabiat-forest);
+    }
+
+    .avatar-lg {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 3px solid var(--tabiat-green);
+      box-shadow: 0 6px 18px rgba(1, 22, 7, 0.12);
+      margin: 0 auto 12px;
+      display: block;
+      background: var(--tabiat-bg-sage);
+    }
+
+    .chairman-card .avatar-lg {
+      border-color: var(--tabiat-gold);
+    }
+
+    .board-card h3 {
+      font-size: 15.5px;
+      font-weight: 900;
+      color: var(--tabiat-ink);
+      margin-bottom: 4px;
+    }
+
+    .board-card .board-role {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--tabiat-forest);
+      margin-bottom: 8px;
+    }
+
+    .board-card p {
+      font-size: 12px;
+      color: var(--tabiat-body);
+      line-height: 1.6;
+    }
+
+    .node-ceo {
+      width: 500px;
+      background: linear-gradient(135deg, var(--tabiat-forest) 0%, var(--tabiat-green-dark) 100%);
+      color: var(--tabiat-white);
+      border: 2.5px solid var(--tabiat-green);
+      border-radius: 18px;
+      padding: 16px 22px;
+      text-align: center;
+      box-shadow: 0 10px 26px rgba(38, 102, 39, 0.2);
+    }
+
+    .node-ceo.selected {
+      border-color: var(--tabiat-gold-bright);
+      box-shadow: 0 0 0 4px rgba(243, 190, 67, 0.35), 0 10px 26px rgba(1, 22, 7, 0.18);
+    }
+
+    .node-ceo h2 {
+      font-size: 20px;
+      font-weight: 900;
+      margin: 5px 0 3px;
+    }
+
+    .person-pill-hero {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 5px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(243, 190, 67, 0.55);
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--tabiat-white);
+    }
+
+    .person-pill-hero .name { color: var(--tabiat-gold-bright); }
+
+    /* LEVEL 2: DUAL STAFF ARMS (FINANCE/LEGAL + INNOVATION ADVISORY) */
+    .staff-row {
+      width: 100%;
+      max-width: 1040px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+    }
+
+    .spine-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .spine-node-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--tabiat-gold);
+      border: 2.5px solid var(--tabiat-white);
+      box-shadow: 0 0 0 2px var(--tabiat-gold);
+      z-index: 2;
+    }
+
+    .staff-branch-right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .staff-branch-left {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .staff-connector-gold {
+      width: 44px;
+      border-top: 3px dashed var(--tabiat-gold);
+      flex-shrink: 0;
+    }
+
+    .staff-connector-blue {
+      width: 44px;
+      border-top: 3px dashed #1D6FB8;
+      flex-shrink: 0;
+    }
+
+    .node-staff {
+      width: 390px;
+      background: linear-gradient(180deg, #FFFDF5 0%, var(--tabiat-gold-tint) 100%);
+      border: 2px dashed var(--tabiat-gold);
+      border-radius: var(--radius-card);
+      padding: 13px 15px;
+    }
+
+    .node-advisory {
+      width: 390px;
+      background: linear-gradient(180deg, #F5FAFF 0%, #EAF4FF 100%);
+      border: 2px solid #2A7AC4;
+      border-radius: var(--radius-card);
+      padding: 13px 15px;
+    }
+
+    /* LEVEL 3: LINE UNITS (PRIORITY 1, PRIORITY 2, FUTURE EQUAL UNITS) */
+    .bus-wrapper { width: 100%; }
+
+    .bus-rail {
+      position: relative;
+      height: 28px;
+      width: 100%;
+    }
+
+    .bus-line-base {
+      position: absolute;
+      top: 0;
+      right: 16.6%;
+      left: 16.6%;
+      height: 2.5px;
+      background: #B6C4B2;
+    }
+
+    .bus-line-active {
+      position: absolute;
+      top: 0;
+      right: 16.6%;
+      width: 48%;
+      height: 3px;
+      background: var(--tabiat-green);
+    }
+
+    .bus-drops {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      height: 100%;
+    }
+
+    .bus-drop { display: flex; justify-content: center; height: 100%; }
+
+    .line-units-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .col-p1 { grid-column: span 4; }
+    .col-p2 { grid-column: span 4; }
+    .col-future { grid-column: span 4; }
+
+    .priority-box {
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: opacity 0.22s ease, filter 0.22s ease;
+    }
+
+    .priority-box-p1 {
+      background: linear-gradient(180deg, #F1FDE0 0%, #E7F6D2 100%);
+      border: 2.5px solid var(--tabiat-green);
+      box-shadow: 0 10px 24px rgba(99, 156, 1, 0.14);
+    }
+
+    .priority-box-p2 {
+      background: linear-gradient(180deg, #F9FDF4 0%, #F2F7EC 100%);
+      border: 2px solid #8EC038;
+      box-shadow: 0 6px 18px rgba(99, 156, 1, 0.08);
+    }
+
+    .priority-box-future {
+      background: var(--tabiat-bg-sage);
+      border: 1.5px solid var(--tabiat-border);
+    }
+
+    .unit-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid #CFE0C6;
+      border-radius: var(--radius-sm);
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .unit-card-p1 { border: 2px solid var(--tabiat-green); }
+
+    .unit-brand {
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--tabiat-green-dark);
+      letter-spacing: 0.2px;
+    }
+
+    .unit-brand-muted {
+      font-size: 13.5px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+    }
+
+    .unit-fa {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--tabiat-ink);
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    .unit-meta {
+      font-size: 12px;
+      color: var(--tabiat-body);
+      margin-top: 5px;
+      line-height: 1.55;
+    }
+
+    .person-box {
+      margin-top: 10px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .person-box-filled {
+      background: #F0FDDA;
+      border: 1px solid #A8D456;
+    }
+
+    .person-box-advisory {
+      background: #FFFFFF;
+      border: 1px solid #9EC7ED;
+    }
+
+    .person-box-open {
+      background: #FFF7F7;
+      border: 1px dashed #E2A3A8;
+    }
+
+    .person-name {
+      font-weight: 900;
+      color: var(--tabiat-deep);
+      font-size: 13px;
+    }
+
+    .person-role {
+      font-size: 11.5px;
+      color: var(--tabiat-body);
+      font-weight: 600;
+    }
+
+    /* Future 2x2 grid inside col-future */
+    .future-2x2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+      flex: 1;
+    }
+
+    .future-mini-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid #D3DDD1;
+      border-radius: 11px;
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    /* Shared Operational Roles Bar under P1 & P2 */
+    .shared-bar {
+      width: 100%;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #F9FCF5;
+      border: 1.5px dashed #9AC466;
+      display: grid;
+      grid-template-columns: auto 1fr 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .shared-bar-label {
+      font-size: 12.5px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      padding-left: 8px;
+      border-left: 2px solid #CDE2B4;
+      line-height: 1.5;
+    }
+
+    .role-mini-card {
+      background: var(--tabiat-white);
+      border: 1.5px dashed #DFA0A5;
+      border-radius: 11px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* ==================== DETAIL INSPECTOR ==================== */
+    .inspector-card {
+      margin-top: 20px;
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-right: 5px solid var(--tabiat-green);
+      border-radius: var(--radius-card);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .inspector-card.staff-mode { border-right-color: var(--tabiat-gold); }
+    .inspector-card.holding-mode { border-right-color: var(--tabiat-deep); }
+    .inspector-card.advisory-mode { border-right-color: #2A7AC4; }
+
+    .inspector-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--tabiat-border);
+    }
+
+    .inspector-title { font-size: 17px; font-weight: 900; color: var(--tabiat-forest); }
+    .inspector-sub { font-size: 13px; font-weight: 800; color: var(--tabiat-muted); }
+
+    .inspector-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      padding-top: 14px;
+    }
+
+    .inspector-col h4 {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--tabiat-green-dark);
+      margin-bottom: 5px;
+    }
+
+    .inspector-col p {
+      font-size: 13.5px;
+      color: var(--tabiat-body);
+    }
+
+    /* ==================== STAFFING & HIRING TABLE ==================== */
+    .staffing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .staffing-panel {
+      background: var(--tabiat-bg-cream);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: var(--radius-card);
+      padding: 20px;
+    }
+
+    .staffing-panel.filled-panel {
+      background: linear-gradient(180deg, #F5FCEB 0%, #FFFFFF 100%);
+      border-color: #B4D782;
+    }
+
+    .staffing-panel h3 {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .staff-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .staff-item {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .staff-item:hover {
+      border-color: var(--tabiat-green);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .staff-item-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .staff-item-name {
+      font-size: 14.5px;
+      font-weight: 900;
+      color: var(--tabiat-ink);
+    }
+
+    .staff-item-desc {
+      font-size: 12.5px;
+      color: var(--tabiat-body);
+    }
+
+    /* ==================== THESIS, FUNNEL, BENCHMARK, GOVERNANCE, ROADMAP ==================== */
+    .thesis-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .thesis-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-top: 4px solid var(--tabiat-green);
+      border-radius: var(--radius-card);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .thesis-card h4 {
+      font-size: 14.5px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      margin-top: 4px;
+    }
+
+    .thesis-card p {
+      font-size: 12.5px;
+      color: var(--tabiat-body);
+      line-height: 1.65;
+    }
+
+    .thesis-asset {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--tabiat-green-dark);
+      background: var(--tabiat-tint-lime);
+      padding: 6px 10px;
+      border-radius: 9px;
+    }
+
+    .funnel-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+
+    .funnel-step {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7FBF3 100%);
+      border: 1.5px solid #CBE0B8;
+      border-radius: 14px;
+      padding: 14px 13px;
+      position: relative;
+    }
+
+    .funnel-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--tabiat-green);
+      color: var(--tabiat-white);
+      font-size: 12.5px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+
+    .funnel-step h5 {
+      font-size: 13.5px;
+      font-weight: 900;
+      color: var(--tabiat-ink);
+      margin-bottom: 4px;
+    }
+
+    .funnel-step p {
+      font-size: 12px;
+      color: var(--tabiat-body);
+      line-height: 1.55;
+    }
+
+    /* Benchmark Table */
+    .table-wrap {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: var(--radius-card);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .strategy-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 760px;
+      font-size: 13px;
+    }
+
+    .strategy-table th {
+      background: var(--tabiat-forest);
+      color: var(--tabiat-white);
+      font-weight: 800;
+      text-align: right;
+      padding: 13px 16px;
+    }
+
+    .strategy-table td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--tabiat-border);
+      color: var(--tabiat-body);
+      vertical-align: top;
+      line-height: 1.65;
+    }
+
+    .strategy-table tr:last-child td { border-bottom: none; }
+    .strategy-table tr:nth-child(even) td { background: #FAFBF7; }
+    .strategy-table td.col-axis { font-weight: 800; color: var(--tabiat-ink); width: 18%; }
+    .strategy-table td.col-nature { background: #F5FCEB !important; color: var(--tabiat-deep); font-weight: 600; }
+
+    /* Revenue & Governance Grid */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .exec-box {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: var(--radius-card);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .exec-box h3 {
+      font-size: 16.5px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--tabiat-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .exec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .exec-list li {
+      background: var(--tabiat-bg-cream);
+      border: 1px solid var(--tabiat-border);
+      border-radius: 11px;
+      padding: 10px 13px;
+      font-size: 13px;
+      color: var(--tabiat-body);
+    }
+
+    .exec-list li strong { color: var(--tabiat-ink); display: block; margin-bottom: 2px; }
+
+    /* 90-Day Roadmap */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .roadmap-card {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .roadmap-card.day30 { border-top: 4px solid var(--tabiat-green); }
+    .roadmap-card.day60 { border-top: 4px solid var(--tabiat-forest); }
+    .roadmap-card.day90 { border-top: 4px solid var(--tabiat-gold); }
+
+    .roadmap-card h4 {
+      font-size: 15.5px;
+      font-weight: 900;
+      color: var(--tabiat-ink);
+      margin: 6px 0 6px;
+    }
+
+    /* ==================== STP ESTABLISHMENT SECTION ==================== */
+    .stp-banner {
+      background: linear-gradient(135deg, #F1FDE0 0%, #FFFFFF 55%, #FFF8E6 100%);
+      border: 2px solid var(--tabiat-green);
+      border-radius: 18px;
+      padding: 18px 22px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stp-benefits {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .stp-benefit-card {
+      background: var(--tabiat-bg-cream);
+      border: 1px solid var(--tabiat-border);
+      border-radius: 14px;
+      padding: 14px 15px;
+    }
+
+    .stp-benefit-card strong {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 900;
+      color: var(--tabiat-forest);
+      margin-bottom: 4px;
+    }
+
+    .stp-benefit-card p {
+      font-size: 12px;
+      color: var(--tabiat-body);
+      line-height: 1.6;
+    }
+
+    .stp-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+
+    .stp-step {
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: 15px;
+      padding: 15px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stp-step.done {
+      border-color: var(--tabiat-green);
+      background: linear-gradient(180deg, #F3FDE4 0%, #FFFFFF 100%);
+    }
+
+    .stp-step.in-progress {
+      border-color: var(--tabiat-gold);
+      background: linear-gradient(180deg, #FFFBF0 0%, #FFFFFF 100%);
+    }
+
+    .stp-step h4 {
+      font-size: 13.5px;
+      font-weight: 900;
+      color: var(--tabiat-ink);
+      margin-top: 6px;
+      margin-bottom: 5px;
+    }
+
+    .stp-step p {
+      font-size: 12px;
+      color: var(--tabiat-body);
+      line-height: 1.6;
+    }
+
+    .stp-owner {
+      padding-top: 8px;
+      border-top: 1px dashed var(--tabiat-border);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--tabiat-forest);
+    }
+
+    /* ==================== PRECISION VECTOR SVG CONCEPTUAL MODEL ==================== */
+    .cm-featured-section {
+      padding: 34px 0 26px;
+    }
+
+    .cm-svg-card {
+      background: #FFFFFF;
+      border: 1.5px solid #C6D9C3;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 14px 38px rgba(1, 22, 7, 0.1);
+    }
+
+    .cm-svg-scroll {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .cm-svg-diagram {
+      width: 100%;
+      min-width: 900px;
+      height: auto;
+      display: block;
+      font-family: 'Vazirmatn', 'IRANSans', Tahoma, sans-serif;
+    }
+
+    .cm-pillars-nav {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .cm-pillar-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-border);
+      border-radius: 13px;
+      padding: 11px 14px;
+      text-decoration: none;
+      color: var(--tabiat-ink);
+      transition: all 0.18s ease;
+    }
+
+    .cm-pillar-link:hover {
+      background: var(--tabiat-tint-lime);
+      border-color: var(--tabiat-green);
+      transform: translateY(-2px);
+    }
+
+    .cm-pillar-link .num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--tabiat-forest);
+      color: var(--tabiat-gold-bright);
+      font-size: 12px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cm-pillar-link .txt {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--tabiat-forest);
+    }
+
+    .cm-pillar-link .sub {
+      font-size: 11.5px;
+      color: var(--tabiat-body);
+      display: block;
+      font-weight: 500;
+    }
+
+    /* ==================== INTERACTIVE DRAG & DROP + LIVE EDIT ==================== */
+    .drag-hint-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #F0FDDA;
+      border: 1px dashed var(--tabiat-green);
+      color: var(--tabiat-forest);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .drag-card {
+      cursor: grab;
+      user-select: none;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, opacity 0.16s ease;
+    }
+
+    .drag-card:active {
+      cursor: grabbing;
+    }
+
+    .drag-card.is-dragging {
+      opacity: 0.42;
+      transform: scale(0.98);
+      border: 2px dashed var(--tabiat-green) !important;
+      box-shadow: none !important;
+    }
+
+    .drag-handle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      color: var(--tabiat-muted);
+      background: var(--tabiat-bg-sage);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: -1px;
+      flex-shrink: 0;
+      cursor: grab;
+    }
+
+    .drag-card:hover .drag-handle {
+      background: var(--tabiat-tint-lime);
+      color: var(--tabiat-green-dark);
+    }
+
+    .drop-zone-active {
+      background: rgba(99, 156, 1, 0.06) !important;
+      outline: 2px dashed var(--tabiat-green);
+      outline-offset: 4px;
+      border-radius: 14px;
+    }
+
+    .priority-rank-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 11.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .rank-1 { background: #FFF0F1; color: #B0000A; border: 1px solid #E89AA0; }
+    .rank-2 { background: #FFF8E6; color: #9A6B00; border: 1px solid #EBC66C; }
+    .rank-3 { background: #F0FDDA; color: #266627; border: 1px solid #A8D456; }
+    .rank-other { background: #EEF3EE; color: #565C65; border: 1px solid #CFD9CC; }
+
+    /* Numbered Draggable Roadmap Task Boxes (Executive Dark Green & Gold matching Conceptual Model Outputs) */
+    .roadmap-task-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      min-height: 120px;
+      padding: 4px 2px;
+      transition: background 0.16s ease;
+    }
+
+    .task-box {
+      background: linear-gradient(135deg, #011607 0%, #143B1B 58%, #266627 100%);
+      border: 2px solid var(--tabiat-gold-bright);
+      border-radius: 14px;
+      padding: 12px 13px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #FFFFFF;
+      line-height: 1.65;
+      box-shadow: 0 6px 18px rgba(1, 22, 7, 0.16);
+    }
+
+    .task-box:hover {
+      border-color: #FFE082;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(1, 22, 7, 0.24);
+    }
+
+    .task-box strong {
+      color: var(--tabiat-gold-bright);
+      font-weight: 800;
+    }
+
+    .task-box .drag-handle {
+      background: rgba(243, 190, 67, 0.16);
+      color: var(--tabiat-gold-bright);
+      border: 1px solid rgba(243, 190, 67, 0.35);
+      margin-top: 2px;
+    }
+
+    .task-box:hover .drag-handle {
+      background: rgba(243, 190, 67, 0.3);
+      color: #FFFFFF;
+    }
+
+    .task-num-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: linear-gradient(180deg, #F6CE62 0%, #E5A91D 100%);
+      color: #011607;
+      font-size: 15px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0;
+      box-shadow: 0 3px 10px rgba(243, 190, 67, 0.38);
+      border: 1.5px solid #FFF2C2;
+    }
+
+    .task-icon-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: rgba(243, 190, 67, 0.14);
+      border: 1px solid rgba(243, 190, 67, 0.45);
+      color: var(--tabiat-gold-bright);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .task-box-body {
+      flex: 1;
+      min-width: 0;
+      color: rgba(255, 255, 255, 0.94);
+      font-weight: 500;
+    }
+
+    .btn-edit-active {
+      background: var(--tabiat-gold) !important;
+      border-color: var(--tabiat-gold-bright) !important;
+      color: var(--tabiat-white) !important;
+    }
+
+    body.live-edit-on [data-editable] {
+      outline: 1.5px dashed var(--tabiat-gold);
+      outline-offset: 2px;
+      border-radius: 6px;
+      cursor: text;
+      user-select: text;
+    }
+
+    body.live-edit-on .drag-card {
+      cursor: text;
+    }
+
+    .save-toast {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 150;
+      background: var(--tabiat-deep);
+      color: var(--tabiat-white);
+      border: 1.5px solid var(--tabiat-gold-bright);
+      border-radius: var(--radius-pill);
+      padding: 8px 16px;
+      font-size: 12.5px;
+      font-weight: 700;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
+
+    .save-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== FOOTER ==================== */
+    .footer-main {
+      background: var(--tabiat-green);
+      color: var(--tabiat-white);
+      padding: 28px 0;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-brand { font-size: 16px; font-weight: 900; }
+    .footer-brand span { color: var(--tabiat-gold-bright); }
+    .footer-note { font-size: 13px; color: rgba(255, 255, 255, 0.92); margin-top: 4px; }
+
+    .footer-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .footer-pill {
+      padding: 5px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--tabiat-white);
+    }
+
+    .footer-bottom {
+      background: var(--tabiat-deep);
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 12.5px;
+      padding: 13px 0;
+      text-align: center;
+    }
+
+    .footer-bottom strong { color: var(--tabiat-gold-bright); }
+
+    @media (max-width: 1024px) {
+      .hero-grid, .vision-grid, .pillars-grid, .staffing-grid, .inspector-grid, .dual-grid, .roadmap-grid {
+        grid-template-columns: 1fr;
+      }
+      .board-showcase-grid, .thesis-grid, .stp-benefits, .cm-pillars-nav {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .funnel-grid, .stp-steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero-stats, .board-showcase-grid, .thesis-grid, .funnel-grid, .stp-benefits, .stp-steps-grid, .cm-pillars-nav { grid-template-columns: 1fr; }
+      .navbar-inner { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media print {
+      .navbar, .toolbar, .btn-pill, .drag-handle, .drag-hint-bar, .cm-zoom-hint, .save-toast { display: none !important; }
+      body { background: #FFFFFF !important; }
+      .chart-shell { box-shadow: none !important; border: 1px solid #CCC !important; overflow: visible !important; }
+      .hero, .node-holding-ceo, .node-ceo, .priority-box-p1, .node-staff, .node-advisory, .holding-layer, .footer-main, .footer-bottom, .brand-title-hub, .brand-title-ventures, .brand-title-dark, .cm-v-header, .cm-v-pill, .cm-circle.primary-circle, .cm-gold-card, .task-box, .task-num-badge {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Clean Centered Hero Banner (Above Navigation) -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-center-lockup">
+        <img src="assets/nature-hub-logo-light.png" alt="لوگوی رسمی Nature Hub" class="logo-hero-transparent" />
+        <h1>سند استراتژی مرکز نوآوری <span class="brand-title-dark ltr">Nature Hub</span></h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Section Navigation Bar (Moved Below Hero) -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <nav class="nav-actions" style="justify-content:center;">
+        <a href="#conceptual-model" class="btn-pill btn-outline-light">مدل مفهومی</a>
+        <a href="#strategy" class="btn-pill btn-outline-light">استراتژی</a>
+        <a href="#board-members" class="btn-pill btn-outline-light">هیئت‌مدیره</a>
+        <a href="#org-chart" class="btn-pill btn-outline-light">چارت شرکتی</a>
+        <a href="#staffing" class="btn-pill btn-outline-light">اولویت جذب</a>
+        <a href="#stp-establishment" class="btn-pill btn-outline-light">استقرار در پارک</a>
+        <a href="#roadmap" class="btn-pill btn-outline-light">نقشه ۹۰ روزه</a>
+        <button id="btn-live-edit" type="button" onclick="toggleLiveEdit()" class="btn-pill btn-outline-light" title="ویرایش مستقیم متن‌ها در جلسه">ویرایش متن</button>
+        <button type="button" onclick="resetBoardChanges()" class="btn-pill btn-outline-light" title="بازنشانی چیدمان و ویرایش‌ها به حالت اولیه">بازنشانی</button>
+        <button onclick="window.print()" class="btn-pill btn-primary">خروجی PDF</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== TOP FEATURED SECTION: PRECISION 1280x720 VECTOR SVG CONCEPTUAL MODEL ==================== -->
+  <section id="conceptual-model" class="cm-featured-section">
+    <div class="container">
+      <div class="cm-svg-card">
+        <div class="cm-svg-scroll">
+          <svg class="cm-svg-diagram" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مدل مفهومی نیچر هاب - چارچوب جامع نوآوری، شتابدهی و سرمایه‌گذاری">
+            <defs>
+              <linearGradient id="cmHeaderGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#0B3B22"/>
+                <stop offset="50%" stop-color="#145634"/>
+                <stop offset="100%" stop-color="#1E7344"/>
+              </linearGradient>
+              <linearGradient id="cmCanvasGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F6FAF7"/>
+                <stop offset="100%" stop-color="#FFFFFF"/>
+              </linearGradient>
+              <linearGradient id="cmFunnelGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#D2DDD7"/>
+                <stop offset="48%" stop-color="#EEF4F0"/>
+                <stop offset="100%" stop-color="#C5D4CC"/>
+              </linearGradient>
+              <linearGradient id="cmGoldCard" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#F6CE62"/>
+                <stop offset="100%" stop-color="#EEB83B"/>
+              </linearGradient>
+              <linearGradient id="cmGreenCircle" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#227E4C"/>
+                <stop offset="100%" stop-color="#134C2F"/>
+              </linearGradient>
+              <linearGradient id="cmHoldingCard" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#011607"/>
+                <stop offset="58%" stop-color="#143B1B"/>
+                <stop offset="100%" stop-color="#266627"/>
+              </linearGradient>
+              <filter id="cmShadow" x="-10%" y="-10%" width="120%" height="125%">
+                <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0D2E1B" flood-opacity="0.09"/>
+              </filter>
+              <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1E4B35"/>
+              </marker>
+              <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4E725E"/>
+              </marker>
+            </defs>
+
+            <!-- Background -->
+            <rect x="0" y="0" width="1280" height="720" fill="url(#cmCanvasGrad)"/>
+
+            <!-- Top Header Banner -->
+            <rect x="0" y="0" width="1280" height="124" fill="url(#cmHeaderGrad)"/>
+            <rect x="0" y="124" width="1280" height="4" fill="#E6B94D"/>
+            <text x="640" y="59" text-anchor="middle" fill="#FFFFFF" font-size="31" font-weight="900">مدل مفهومی نیچر هاب (Nature Hub Conceptual Model)</text>
+            <text x="640" y="99" text-anchor="middle" fill="#F2D17B" font-size="19.5" font-weight="600">چارچوب جامع نوآوری، شتابدهی و سرمایه‌گذاری</text>
+
+            <!-- ==================== COLUMN 1: INPUTS & CHANNELS (RIGHT) ==================== -->
+            <rect x="1028" y="170" width="200" height="38" rx="10" fill="#144A30" filter="url(#cmShadow)"/>
+            <text x="1128" y="195" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="900">۱. ورودی‌ها و مجاری جذب</text>
+
+            <!-- Curved Arrows from 5 Circles to 3 Applicant Cards -->
+            <g fill="none" stroke="#1E4B35" stroke-width="2" marker-end="url(#arrowDark)">
+              <!-- Circle 1 -> Card 1 top -->
+              <path d="M 1081 268 Q 1050 272 1050 327"/>
+              <!-- Circle 2 -> Card 1 right -->
+              <path d="M 1152 346 Q 1142 356 1134 358"/>
+              <!-- Circle 3 -> Card 2 right -->
+              <path d="M 1165 432 L 1134 432"/>
+              <!-- Circle 4 -> Card 3 right -->
+              <path d="M 1152 518 Q 1142 508 1134 506"/>
+              <!-- Circle 5 -> Card 3 bottom -->
+              <path d="M 1088 594 Q 1050 592 1050 537"/>
+            </g>
+
+            <!-- 5 Input Circles in Exact Arc (Enlarged r=45 for comfortable text fit) -->
+            <g filter="url(#cmShadow)">
+              <!-- Circle 1: Tabiat Holding (Primary Solid Green) -->
+              <circle cx="1126" cy="268" r="45" fill="url(#cmGreenCircle)"/>
+              <text x="1126" y="264" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="900">هلدینگ</text>
+              <text x="1126" y="286" text-anchor="middle" fill="#FFFFFF" font-size="15.5" font-weight="900">طبیعت</text>
+
+              <!-- Circle 2: Universities & STPs -->
+              <circle cx="1198" cy="342" r="45" fill="#FFFFFF" stroke="#195236" stroke-width="2.2"/>
+              <text x="1198" y="328" text-anchor="middle" fill="#0F2D1D" font-size="11.5" font-weight="900">دانشگاه‌ها و</text>
+              <text x="1198" y="346" text-anchor="middle" fill="#0F2D1D" font-size="11.5" font-weight="900">پارک‌های علم</text>
+              <text x="1198" y="364" text-anchor="middle" fill="#0F2D1D" font-size="11.5" font-weight="900">و فناوری</text>
+
+              <!-- Circle 3: Reverse Pitch -->
+              <circle cx="1212" cy="432" r="45" fill="#FFFFFF" stroke="#195236" stroke-width="2.2"/>
+              <text x="1212" y="420" text-anchor="middle" fill="#0F2D1D" font-size="11.8" font-weight="900">چالش‌های</text>
+              <text x="1212" y="437" text-anchor="middle" fill="#0F2D1D" font-size="11.8" font-weight="900">معکوس</text>
+              <text x="1212" y="453" text-anchor="middle" fill="#2A5A41" font-size="9.5" font-weight="800" direction="ltr">(Reverse Pitch)</text>
+
+              <!-- Circle 4: Portal & Website -->
+              <circle cx="1198" cy="522" r="45" fill="#FFFFFF" stroke="#195236" stroke-width="2.2"/>
+              <text x="1198" y="517" text-anchor="middle" fill="#0F2D1D" font-size="12.2" font-weight="900">پرتال جذب و</text>
+              <text x="1198" y="537" text-anchor="middle" fill="#0F2D1D" font-size="12.2" font-weight="900">وب‌سایت</text>
+
+              <!-- Circle 5: Social Media & Events (3 clean lines well inside r=45) -->
+              <circle cx="1134" cy="594" r="45" fill="#FFFFFF" stroke="#195236" stroke-width="2.2"/>
+              <text x="1134" y="580" text-anchor="middle" fill="#0F2D1D" font-size="11.5" font-weight="900">شبکه‌های</text>
+              <text x="1134" y="598" text-anchor="middle" fill="#0F2D1D" font-size="11.5" font-weight="900">اجتماعی و</text>
+              <text x="1134" y="616" text-anchor="middle" fill="#0F2D1D" font-size="11.5" font-weight="900">رویدادها</text>
+            </g>
+
+            <!-- 3 Applicant Rounded Cards -->
+            <g filter="url(#cmShadow)">
+              <!-- Card 1: Individual -->
+              <rect x="972" y="332" width="158" height="56" rx="10" fill="#FFFFFF" stroke="#8FA99B" stroke-width="1.7"/>
+              <text x="1036" y="365" text-anchor="middle" fill="#0F2D1D" font-size="13.5" font-weight="900">فرد / ایده‌پرداز</text>
+              <g transform="translate(1096, 347)" fill="#174D32">
+                <circle cx="11" cy="7" r="4.5"/>
+                <path d="M3 20c0-4 3.5-6.5 8-6.5s8 2.5 8 6.5z"/>
+              </g>
+
+              <!-- Card 2: Startup Team -->
+              <rect x="972" y="404" width="158" height="56" rx="10" fill="#FFFFFF" stroke="#8FA99B" stroke-width="1.7"/>
+              <text x="1036" y="437" text-anchor="middle" fill="#0F2D1D" font-size="13.5" font-weight="900">تیم استارتاپی</text>
+              <g transform="translate(1094, 419)" fill="#174D32">
+                <circle cx="12" cy="7" r="3.6"/>
+                <circle cx="5.5" cy="9" r="2.8"/>
+                <circle cx="18.5" cy="9" r="2.8"/>
+                <path d="M7 20c0-3.2 2.2-5 5-5s5 1.8 5 5z"/>
+                <path d="M1.5 20c0-2.4 1.6-3.8 4-3.8 1 0 1.8.3 2.4.7-.8 1-1.2 2-1.2 3.1z"/>
+                <path d="M17.3 20c0-1.1-.4-2.1-1.2-3.1.6-.4 1.4-.7 2.4-.7 2.4 0 4 1.4 4 3.8z"/>
+              </g>
+
+              <!-- Card 3: Growing Company / Startup -->
+              <rect x="972" y="476" width="158" height="56" rx="10" fill="#FFFFFF" stroke="#8FA99B" stroke-width="1.7"/>
+              <text x="1034" y="499" text-anchor="middle" fill="#0F2D1D" font-size="13" font-weight="900">شرکت / استارتاپ</text>
+              <text x="1034" y="519" text-anchor="middle" fill="#0F2D1D" font-size="13" font-weight="900">در حال رشد</text>
+              <g transform="translate(1096, 491)" fill="#174D32">
+                <rect x="3" y="3" width="10" height="19" rx="1"/>
+                <rect x="14" y="9" width="7" height="13" rx="1"/>
+                <rect x="5.5" y="6" width="2" height="2" fill="#FFFFFF"/>
+                <rect x="9" y="6" width="2" height="2" fill="#FFFFFF"/>
+                <rect x="5.5" y="10" width="2" height="2" fill="#FFFFFF"/>
+                <rect x="9" y="10" width="2" height="2" fill="#FFFFFF"/>
+                <rect x="5.5" y="14" width="2" height="2" fill="#FFFFFF"/>
+                <rect x="9" y="14" width="2" height="2" fill="#FFFFFF"/>
+              </g>
+            </g>
+
+            <!-- Converging Connector from 3 Applicant Cards to Funnel -->
+            <g fill="none" stroke="#1E4B35" stroke-width="2">
+              <path d="M 972 360 L 953 360 L 953 504 L 972 504"/>
+              <path d="M 972 432 L 929 432" marker-end="url(#arrowDark)"/>
+            </g>
+
+            <!-- ==================== COLUMN 2: EVALUATION & DECISION FUNNEL ==================== -->
+            <rect x="756" y="170" width="178" height="38" rx="10" fill="#144A30" filter="url(#cmShadow)"/>
+            <text x="845" y="195" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="900">۲. ارزیابی و تصمیم‌گیری</text>
+
+            <!-- 3D Vector Funnel Body & Rim -->
+            <g filter="url(#cmShadow)">
+              <path d="M 753 292 L 937 292 L 892 572 L 798 572 Z" fill="url(#cmFunnelGrad)" stroke="#7A9687" stroke-width="1.8"/>
+              <ellipse cx="845" cy="292" rx="92" ry="15" fill="#DCE6E0" stroke="#7A9687" stroke-width="1.8"/>
+            </g>
+
+            <!-- 3 Inner Funnel Stages + Downward Arrows -->
+            <g filter="url(#cmShadow)">
+              <rect x="774" y="328" width="142" height="48" rx="9" fill="#FFFFFF" stroke="#8CA698" stroke-width="1.6"/>
+              <text x="845" y="357" text-anchor="middle" fill="#0F2D1D" font-size="14" font-weight="900">پیش‌غربالگری</text>
+
+              <line x1="845" y1="376" x2="845" y2="399" stroke="#1E4B35" stroke-width="2" marker-end="url(#arrowDark)"/>
+
+              <rect x="780" y="403" width="130" height="52" rx="9" fill="#FFFFFF" stroke="#8CA698" stroke-width="1.6"/>
+              <text x="845" y="425" text-anchor="middle" fill="#0F2D1D" font-size="13" font-weight="900">ارزیابی تخصصی،</text>
+              <text x="845" y="445" text-anchor="middle" fill="#0F2D1D" font-size="13" font-weight="900">فنی و مالی</text>
+
+              <line x1="845" y1="455" x2="845" y2="478" stroke="#1E4B35" stroke-width="2" marker-end="url(#arrowDark)"/>
+
+              <rect x="788" y="482" width="114" height="50" rx="9" fill="#FFFFFF" stroke="#8CA698" stroke-width="1.6"/>
+              <text x="845" y="504" text-anchor="middle" fill="#0F2D1D" font-size="12.5" font-weight="900">کمیته راهبری</text>
+              <text x="845" y="523" text-anchor="middle" fill="#0F2D1D" font-size="12.5" font-weight="900">سرمایه‌گذاری</text>
+            </g>
+
+            <!-- Dashed Branching Connectors from Funnel Left to Engine Upper & Lower Boxes -->
+            <g fill="none" stroke="#4E725E" stroke-width="1.9" stroke-dasharray="5 4">
+              <path d="M 768 432 L 732 432"/>
+              <path d="M 732 336 L 732 532"/>
+              <path d="M 732 336 L 707 336" marker-end="url(#arrowMuted)"/>
+              <path d="M 732 532 L 707 532" marker-end="url(#arrowMuted)"/>
+            </g>
+
+            <!-- ==================== COLUMN 3: VALUE CREATION & PROCESSING ENGINE ==================== -->
+            <!-- Outer Frame -->
+            <rect x="334" y="190" width="370" height="436" rx="16" fill="#FFFFFF" fill-opacity="0.55" stroke="#7A9687" stroke-width="1.8"/>
+            <!-- Centered Top Pill sitting on Frame Border -->
+            <rect x="408" y="170" width="222" height="38" rx="10" fill="#144A30" filter="url(#cmShadow)"/>
+            <text x="519" y="195" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="900">۳. موتور خلق ارزش و پردازش</text>
+
+            <!-- Upper Engine Sub-box: بازوهای سرمایه‌گذاری و خلق ارزش -->
+            <rect x="352" y="232" width="334" height="170" rx="14" fill="#FFFFFF" stroke="#9BB4A6" stroke-width="1.6" filter="url(#cmShadow)"/>
+            <text x="519" y="260" text-anchor="middle" fill="#144A30" font-size="15" font-weight="900">بازوهای سرمایه‌گذاری و خلق ارزش</text>
+
+            <!-- 2x2 Gold Cards inside Upper Box -->
+            <g filter="url(#cmShadow)">
+              <!-- Top-Right: Nature Studio -->
+              <rect x="526" y="276" width="146" height="53" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="599" y="299" text-anchor="middle" fill="#14261B" font-size="12.8" font-weight="900">استودیو خلق کسب‌وکار</text>
+              <text x="599" y="318" text-anchor="middle" fill="#264230" font-size="11" font-weight="700" direction="ltr">(Nature Studio)</text>
+
+              <!-- Top-Left: Nature Lab -->
+              <rect x="366" y="276" width="146" height="53" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="439" y="299" text-anchor="middle" fill="#14261B" font-size="12.8" font-weight="900">شتابدهنده</text>
+              <text x="439" y="318" text-anchor="middle" fill="#264230" font-size="11" font-weight="700" direction="ltr">(Nature Lab)</text>
+
+              <!-- Bottom-Right: Coworking Space -->
+              <rect x="526" y="338" width="146" height="53" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="599" y="361" text-anchor="middle" fill="#14261B" font-size="12.8" font-weight="900">فضای کار اشتراکی</text>
+              <text x="599" y="380" text-anchor="middle" fill="#264230" font-size="11" font-weight="700" direction="ltr">(Coworking Space)</text>
+
+              <!-- Bottom-Left: Nature Ventures -->
+              <rect x="366" y="338" width="146" height="53" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="439" y="361" text-anchor="middle" fill="#14261B" font-size="12.8" font-weight="900">سرمایه‌گذاری خطرپذیر</text>
+              <text x="439" y="380" text-anchor="middle" fill="#264230" font-size="11" font-weight="700" direction="ltr">(Nature Ventures)</text>
+            </g>
+
+            <!-- Bidirectional Semi-Circular Dashed Cycle Arrows (رفت و برگشت دوطرفه) -->
+            <g fill="none" stroke="#2B5E43" stroke-width="2" stroke-dasharray="4 3">
+              <!-- Right semi-circle arc going DOWN (Upper -> Lower) -->
+              <path d="M 538 403 C 556 413, 556 436, 538 446" marker-end="url(#arrowDark)"/>
+              <!-- Left semi-circle arc going UP (Lower -> Upper) -->
+              <path d="M 500 447 C 482 437, 482 414, 500 404" marker-end="url(#arrowDark)"/>
+            </g>
+
+            <!-- Lower Engine Sub-box: توانمندسازی و اهرم‌های هلدینگ -->
+            <rect x="352" y="448" width="334" height="166" rx="14" fill="#FFFFFF" stroke="#9BB4A6" stroke-width="1.6" filter="url(#cmShadow)"/>
+            <text x="519" y="476" text-anchor="middle" fill="#144A30" font-size="15" font-weight="900">توانمندسازی و اهرم‌های هلدینگ</text>
+
+            <!-- Row 1 (3 Gold Cards) + Row 2 (2 Gold Cards) -->
+            <g filter="url(#cmShadow)">
+              <!-- Venture Client -->
+              <rect x="576" y="491" width="96" height="52" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="624" y="513" text-anchor="middle" fill="#14261B" font-size="12.2" font-weight="900">مشتری جسور</text>
+              <text x="624" y="531" text-anchor="middle" fill="#264230" font-size="10" font-weight="700" direction="ltr">(Venture Client)</text>
+
+              <!-- Advisory, Financial & Legal -->
+              <rect x="471" y="491" width="96" height="52" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="519" y="512" text-anchor="middle" fill="#14261B" font-size="11.4" font-weight="900">خدمات مشاوره‌ای،</text>
+              <text x="519" y="530" text-anchor="middle" fill="#14261B" font-size="11.4" font-weight="900">مالی و حقوقی</text>
+
+              <!-- Nature Academy -->
+              <rect x="366" y="491" width="96" height="52" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="414" y="513" text-anchor="middle" fill="#14261B" font-size="12.2" font-weight="900">آکادمی</text>
+              <text x="414" y="531" text-anchor="middle" fill="#264230" font-size="10" font-weight="700" direction="ltr">(Nature Academy)</text>
+
+              <!-- Distribution Network -->
+              <rect x="526" y="553" width="146" height="46" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="599" y="581" text-anchor="middle" fill="#14261B" font-size="12.8" font-weight="900">شبکه توزیع</text>
+
+              <!-- Production Lines & Factories -->
+              <rect x="366" y="553" width="146" height="46" rx="9" fill="url(#cmGoldCard)" stroke="#DFA828" stroke-width="1"/>
+              <text x="439" y="581" text-anchor="middle" fill="#14261B" font-size="12.8" font-weight="900">خطوط تولید و کارخانجات</text>
+            </g>
+
+            <!-- ==================== BRANCHING 4-WAY TREE FROM ENGINE TO OUTPUTS ==================== -->
+            <g fill="none" stroke="#1E4B35" stroke-width="2">
+              <path d="M 334 432 L 308 432"/>
+              <path d="M 308 302 L 308 560"/>
+              <path d="M 308 302 L 289 302" marker-end="url(#arrowDark)"/>
+              <path d="M 308 388 L 289 388" marker-end="url(#arrowDark)"/>
+              <path d="M 308 474 L 289 474" marker-end="url(#arrowDark)"/>
+              <path d="M 308 560 L 289 560" marker-end="url(#arrowDark)"/>
+            </g>
+
+            <!-- ==================== COLUMN 4: OUTPUTS & VALUE ADDED (LEFT) ==================== -->
+            <rect x="52" y="170" width="202" height="38" rx="10" fill="#144A30" filter="url(#cmShadow)"/>
+            <text x="153" y="195" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="900">۴. خروجی‌ها و ارزش افزوده</text>
+
+            <g filter="url(#cmShadow)">
+              <!-- Output 1 (MOVED TO TOP): Tax Exemptions & Knowledge-Based Facilities -->
+              <rect x="24" y="264" width="260" height="72" rx="12" fill="url(#cmHoldingCard)" stroke="#F3BE43" stroke-width="2"/>
+              <text x="134" y="295" text-anchor="middle" fill="#FFFFFF" font-size="12.8" font-weight="900">بهره‌مندی از معافیت‌های مالیاتی</text>
+              <text x="134" y="316" text-anchor="middle" fill="#F3BE43" font-size="12.8" font-weight="900">و تسهیلات دانش‌بنیان</text>
+              <g transform="translate(245, 288)" fill="none" stroke="#F3BE43" stroke-width="2">
+                <path d="M12 2L20 5v6c0 5.5-3.4 9.6-8 11-4.6-1.4-8-5.5-8-11V5l8-3z" fill="rgba(243,190,67,0.18)"/>
+                <path d="M8.5 15l7-7" stroke="#F3BE43" stroke-width="1.9" stroke-linecap="round"/>
+                <circle cx="9.2" cy="9.2" r="1.2" fill="#F3BE43" stroke="none"/>
+                <circle cx="14.8" cy="14.8" r="1.2" fill="#F3BE43" stroke="none"/>
+              </g>
+
+              <!-- Output 2: Product Portfolio & Value Chain M&A -->
+              <rect x="24" y="348" width="260" height="76" rx="12" fill="url(#cmHoldingCard)" stroke="#F3BE43" stroke-width="2"/>
+              <text x="134" y="373" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="900">توسعه سبد محصولات و نوآوری</text>
+              <text x="134" y="392" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="900">در زنجیره ارزش هلدینگ</text>
+              <text x="134" y="411" text-anchor="middle" fill="#F3BE43" font-size="11.5" font-weight="800">(ادغام و M&amp;A)</text>
+              <g transform="translate(245, 371)" fill="none" stroke="#F3BE43" stroke-width="2">
+                <path d="M12 2L21 7v10l-9 5-9-5V7l9-5z" fill="rgba(243,190,67,0.18)"/>
+                <path d="M3 7l9 5 9-5M12 12v10"/>
+              </g>
+
+              <!-- Output 3: Startup Exit & Financial ROI -->
+              <rect x="24" y="436" width="260" height="72" rx="12" fill="url(#cmHoldingCard)" stroke="#F3BE43" stroke-width="2"/>
+              <text x="134" y="468" text-anchor="middle" fill="#FFFFFF" font-size="12.8" font-weight="900">خروج از استارتاپ‌ها و</text>
+              <text x="134" y="488" text-anchor="middle" fill="#F3BE43" font-size="12.8" font-weight="900">بازدهی مالی سرمایه‌گذاری</text>
+              <g transform="translate(245, 460)" fill="none" stroke="#F3BE43" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 18 9 11 13 15 22 5"/>
+                <polyline points="16 5 22 5 22 11"/>
+              </g>
+
+              <!-- Output 4: Talent & Innovation Ecosystem -->
+              <rect x="24" y="520" width="260" height="72" rx="12" fill="url(#cmHoldingCard)" stroke="#F3BE43" stroke-width="2"/>
+              <text x="134" y="552" text-anchor="middle" fill="#FFFFFF" font-size="12.8" font-weight="900">جذب استعداد، تیم‌سازی و</text>
+              <text x="134" y="572" text-anchor="middle" fill="#F3BE43" font-size="12.8" font-weight="900">توسعه اکوسیستم نوآوری</text>
+              <g transform="translate(244, 544)" fill="#F3BE43">
+                <circle cx="12" cy="7" r="3.6"/>
+                <circle cx="5.5" cy="9" r="2.8"/>
+                <circle cx="18.5" cy="9" r="2.8"/>
+                <path d="M7 20c0-3.2 2.2-5 5-5s5 1.8 5 5z"/>
+                <path d="M1.5 20c0-2.4 1.6-3.8 4-3.8 1 0 1.8.3 2.4.7-.8 1-1.2 2-1.2 3.1z"/>
+                <path d="M17.3 20c0-1.1-.4-2.1-1.2-3.1.6-.4 1.4-.7 2.4-.7 2.4 0 4 1.4 4 3.8z"/>
+              </g>
+            </g>
+
+            <!-- ==================== BOTTOM FOOTER INSIDE SVG ==================== -->
+            <line x1="126" y1="664" x2="1136" y2="664" stroke="#4D6F5D" stroke-width="1.8"/>
+            <text x="640" y="695" text-anchor="middle" fill="#0F2D1D" font-size="16.5" font-weight="900">طراحی و تدوین مدل مفهومی: مرتضی دانش</text>
+            <text x="1196" y="695" text-anchor="middle" fill="#144A30" font-size="31" font-weight="900">طبیعت</text>
+            <image href="assets/nature-hub-logo.png" x="24" y="642" width="84" height="68" preserveAspectRatio="xMidYMid meet"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Quick Pillar Links connecting the 4 blocks of the Conceptual Model to sections below -->
+      <div class="cm-pillars-nav">
+        <a href="#thesis" class="cm-pillar-link">
+          <div style="display:flex; align-items:center; gap:9px;">
+            <span class="num">۱</span>
+            <div>
+              <span class="txt">ورودی‌ها و قیف جذب</span>
+              <span class="sub">مشاهده تز CVC و قیف معاملات</span>
+            </div>
+          </div>
+          <span style="color:var(--tabiat-green); font-weight:900;">↓</span>
+        </a>
+
+        <a href="#board-members" class="cm-pillar-link">
+          <div style="display:flex; align-items:center; gap:9px;">
+            <span class="num">۲</span>
+            <div>
+              <span class="txt">ارزیابی و کمیته تصمیم‌گیری</span>
+              <span class="sub">هیئت‌مدیره و آیین‌نامه حاکمیتی</span>
+            </div>
+          </div>
+          <span style="color:var(--tabiat-green); font-weight:900;">↓</span>
+        </a>
+
+        <a href="#org-chart" class="cm-pillar-link">
+          <div style="display:flex; align-items:center; gap:9px;">
+            <span class="num">۳</span>
+            <div>
+              <span class="txt">موتور خلق ارزش و بازوها</span>
+              <span class="sub">چارت شرکتی و استقرار در پارک</span>
+            </div>
+          </div>
+          <span style="color:var(--tabiat-green); font-weight:900;">↓</span>
+        </a>
+
+        <a href="#roadmap" class="cm-pillar-link">
+          <div style="display:flex; align-items:center; gap:9px;">
+            <span class="num">۴</span>
+            <div>
+              <span class="txt">خروجی‌ها و ارزش افزوده</span>
+              <span class="sub">اهداف و نقشه راه ۹۰ روزه</span>
+            </div>
+          </div>
+          <span style="color:var(--tabiat-green); font-weight:900;">↓</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 1: STRATEGY & GOALS ==================== -->
+  <section id="strategy" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">چشم‌انداز، مأموریت و ارکان استراتژیک <span class="brand-title-hub ltr">Nature Hub</span></h2>
+          <p class="section-desc">نقشه هدف‌گذاری کلان شرکت مستقل <strong class="brand-bold ltr">Nature Hub</strong> برای تبدیل مقیاس صنعتی و شبکه پخش هلدینگ طبیعت به مزیت رقابتی در اکوسیستم سرمایه‌گذاری و نوآوری کشور.</p>
+        </div>
+      </div>
+
+      <div class="vision-grid">
+        <div class="vision-card">
+          <h3>چشم‌انداز راهبردی (Vision)</h3>
+          <p>
+            تبدیل شدن <strong class="brand-bold ltr">Nature Hub</strong> به برترین و اثرگذارترین شرکت نوآوری و سرمایه‌گذاری خطرپذیر شرکتی (CVC) در زنجیره ارزش صنایع غذایی، کشاورزی هوشمند، لجستیک و خرده‌فروشی ایران با تکیه بر ظرفیت کم‌نظیر هلدینگ طبیعت.
+          </p>
+        </div>
+        <div class="vision-card gold-border">
+          <h3>مأموریت شرکتی (Mission)</h3>
+          <p>
+            شناسایی، سرمایه‌گذاری و شتابدهی استارتاپ‌های تحول‌آفرین از طریق <strong class="brand-bold ltr">Nature Ventures</strong> و <strong class="brand-bold ltr">Nature Lab</strong>، و هم‌زمان توانمندسازی شرکت‌های زیرمجموعه هلدینگ طبیعت برای دانش‌بنیان‌شدن، جذب تسهیلات نوآورانه و حل چالش‌های فناورانه کارخانه‌ها و پخش.
+          </p>
+        </div>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Pillar 1: Nature Ventures -->
+        <article class="pillar-card p1">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <span class="badge badge-p1">اولویت ۱ · محور اصلی</span>
+              <span class="status-filled">سرپرست جذب‌شده</span>
+            </div>
+            <h4><span class="brand-title-ventures ltr" style="font-size:16px;">Nature Ventures</span> (سرمایه‌گذاری خطرپذیر - CVC)</h4>
+            <ul class="pillar-list">
+              <li>سرمایه‌گذاری هوشمند در استارتاپ‌های مرحله رشد هم‌راستا با زنجیره ارزش طبیعت (<span class="ltr">FoodTech, AgriTech, Logistics, RetailTech</span>).</li>
+              <li>اجرای معاملات ادغام و تملیک (M&amp;A) برای تکمیل سبد کسب‌وکارها و ورود به بازارهای جدید.</li>
+              <li>ایجاد بازدهی مالی پایدار در کنار هم‌افزایی استراتژیک با کارخانه‌ها و شبکه فروش هلدینگ.</li>
+            </ul>
+          </div>
+          <div class="pillar-kpi">هدف سال اول: تدوین آیین‌نامه کمیته سرمایه‌گذاری، بررسی +۵۰ طرح و بستن ۲ تا ۴ معامله کلیدی</div>
+        </article>
+
+        <!-- Pillar 2: Nature Lab -->
+        <article class="pillar-card p2">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <span class="badge badge-p2">اولویت ۲ · گام بعدی</span>
+              <span class="status-open">مدیر در انتظار جذب</span>
+            </div>
+            <h4><span class="brand-bold ltr">Nature Lab</span> (شتابدهنده و آزمایشگاه نوآوری)</h4>
+            <ul class="pillar-list">
+              <li>جذب تیم‌های اولیه مستعد، اعتبارسنجی ایده و تست سریع <span class="ltr">MVP</span> در محیط واقعی کسب‌وکار.</li>
+              <li>تأمین قیف ورودی اختصاصی و کم‌ریسک برای سرمایه‌گذاری‌های بعدی <strong class="brand-bold ltr">Nature Ventures</strong>.</li>
+              <li>مدل مشارکت سهامی چابک و استاندارد (۵ تا ۱۵ درصد سهام) با پشتیبانی منتورینگ و دسترسی به شبکه هلدینگ.</li>
+            </ul>
+          </div>
+          <div class="pillar-kpi">هدف سال اول: جذب مدیر شتابدهنده، طراحی فراخوان اول و پذیرش ۶ تا ۱۰ تیم در چرخه نخست</div>
+        </article>
+
+        <!-- Pillar 3: Nature Advisory -->
+        <article class="pillar-card p3">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <span class="badge badge-advisory">واحد فعال · مستقر</span>
+              <span class="status-filled">مشاور جذب‌شده</span>
+            </div>
+            <h4><span class="brand-bold ltr">Nature Advisory</span> (مشاوره نوآوری و دانش‌بنیان)</h4>
+            <ul class="pillar-list">
+              <li>ارائه مشاوره تخصصی به شرکت‌های زیرمجموعه هلدینگ طبیعت و استارتاپ‌ها برای اخذ تأییدیه دانش‌بنیان.</li>
+              <li>شناسایی و جذب حداکثری تسهیلات، گرنت‌ها، معافیت‌های مالیاتی و حمایت‌های صندوق نوآوری و شکوفایی.</li>
+              <li>ایجاد جریان درآمدی و ارزش افزوده سریع (Quick Win) برای هلدینگ طبیعت از ماه‌های اول فعالیت.</li>
+            </ul>
+          </div>
+          <div class="pillar-kpi">هدف سال اول: عارضه‌یابی شرکت‌های گروه طبیعت و پیشبرد پرونده دانش‌بنیان و تسهیلات حداقل ۳ شرکت</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 1.5: BOARD OF DIRECTORS ==================== -->
+  <section id="board-members" class="section" style="padding-top: 8px;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">اعضای هیئت‌مدیره شرکت <span class="brand-title-hub ltr">Nature Hub</span></h2>
+          <p class="section-desc">ترکیب حاکمیتی شرکت مستقل <strong class="brand-bold ltr">Nature Hub</strong> به عنوان بازوی راهبردی نوآوری و سرمایه‌گذاری هلدینگ طبیعت.</p>
+        </div>
+      </div>
+
+      <div class="board-showcase-grid">
+        <article class="board-card chairman-card">
+          <img src="assets/board-4.jpg" alt="مهندس مختاریانی" class="avatar-lg" />
+          <span class="badge badge-umbrella" style="margin-bottom:8px;">رئیس هیئت‌مدیره · مدیرعامل هلدینگ طبیعت</span>
+          <h3>مهندس مختاریانی</h3>
+          <div class="board-role">رئیس هیئت‌مدیره <span class="ltr">Nature Hub</span></div>
+          <p>مدیرعامل هلدینگ صنایع غذایی طبیعت (طبیعت سبز پارس کهن) و راهبر عالی سیاست‌های کلان، تخصیص سرمایه و هم‌افزایی گروه.</p>
+        </article>
+
+        <article class="board-card ceo-card">
+          <img src="assets/board-2.jpg" alt="مرتضی دانش" class="avatar-lg" />
+          <span class="badge badge-p1" style="margin-bottom:8px;">مدیرعامل و عضو هیئت‌مدیره</span>
+          <h3>مرتضی دانش</h3>
+          <div class="board-role">مدیرعامل <span class="ltr">Nature Hub</span></div>
+          <p>راهبری اجرایی شرکت، توسعه <strong class="ltr">Nature Ventures</strong> و <strong class="ltr">Nature Lab</strong> و مدیریت تیم عملیاتی.</p>
+        </article>
+
+        <article class="board-card member-board-card">
+          <img src="assets/board-1.jpg" alt="دکتر محمود مختاریانی" class="avatar-lg" />
+          <span class="badge badge-holding-light" style="margin-bottom:8px;">عضو هیئت‌مدیره</span>
+          <h3>دکتر محمود مختاریانی</h3>
+          <div class="board-role">عضو هیئت‌مدیره <span class="ltr">Nature Hub</span></div>
+          <p>مشارکت در تصمیم‌گیری‌های راهبردی، تصویب برنامه‌های توسعه و نظارت عالیه سرمایه‌گذاری.</p>
+        </article>
+
+        <article class="board-card member-board-card">
+          <img src="assets/board-3.jpg" alt="مسعود فارسی" class="avatar-lg" />
+          <span class="badge badge-holding-light" style="margin-bottom:8px;">عضو هیئت‌مدیره</span>
+          <h3>مسعود فارسی</h3>
+          <div class="board-role">عضو هیئت‌مدیره <span class="ltr">Nature Hub</span></div>
+          <p>مشارکت در حاکمیت شرکتی، هم‌افزایی سازمانی و توسعه سرمایه انسانی با هلدینگ طبیعت.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 2: CORPORATE ORG CHART ==================== -->
+  <main id="org-chart" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">چارت سازمانی استاندارد شرکت <span class="brand-title-hub ltr">Nature Hub</span> و اتصال به هلدینگ طبیعت</h2>
+          <p class="section-desc">ساختار استاندارد شرکت‌های زیرمجموعه هلدینگ با تفکیک شفاف افراد جذب‌شده (با نام واقعی)، پست‌های در انتظار جذب، اولویت‌بندی اجرایی و بازوهای صف و ستاد.</p>
+        </div>
+      </div>
+
+      <!-- Controls Bar -->
+      <div class="toolbar">
+        <div class="filter-group" role="tablist" aria-label="فیلتر اولویت و وضعیت">
+          <button data-filter="all" class="filter-pill active">همه واحدها</button>
+          <button data-filter="p1" class="filter-pill">اولویت ۱: Nature Ventures</button>
+          <button data-filter="p2" class="filter-pill">اولویت ۲: Nature Lab</button>
+          <button data-filter="advisory" class="filter-pill">مشاوره نوآوری (فعال)</button>
+          <button data-filter="future" class="filter-pill">سایر واحدها (بدون تقدم و تأخر)</button>
+        </div>
+
+        <div class="toolbar-right">
+          <div class="filter-group" aria-label="فیلتر وضعیت جذب">
+            <button data-hiring="all" class="filter-pill active" style="padding:5px 11px; font-size:12px;">همه پست‌ها</button>
+            <button data-hiring="filled" class="filter-pill" style="padding:5px 11px; font-size:12px;">فقط جذب‌شده‌ها</button>
+            <button data-hiring="open" class="filter-pill" style="padding:5px 11px; font-size:12px;">فقط در انتظار جذب</button>
+          </div>
+          <label class="toggle-switch">
+            <input id="toggle-holding" type="checkbox" checked />
+            <span>نمایش سطح هلدینگ طبیعت</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Legend -->
+      <div class="legend">
+        <div class="legend-items">
+          <span class="legend-item"><span class="status-filled">جذب‌شده / مستقر</span></span>
+          <span class="legend-item"><span class="status-open">در انتظار جذب (اولویت‌دار)</span></span>
+          <span class="legend-item"><span class="status-tbc">توسعه آتی (بدون تقدم و تأخر)</span></span>
+          <span class="legend-item"><span class="line-sample line-dashed-gold"></span><span>واحد ستادی مستقیم (Staff)</span></span>
+          <span class="legend-item"><span class="line-sample line-solid-green"></span><span>واحد صف (Line)</span></span>
+        </div>
+        <span>روی هر باکس کلیک کنید تا جزئیات استراتژیک آن نمایش داده شود</span>
+      </div>
+
+      <!-- Org Chart Canvas -->
+      <div class="chart-shell">
+        <div class="chart-canvas">
+
+          <!-- ==================== LEVEL 0: TABIAT HOLDING ==================== -->
+          <div id="holding-section" style="width:100%; display:flex; flex-direction:column; align-items:center;">
+            <div class="holding-layer">
+              <div class="holding-layer-label">
+                <div class="holding-layer-title">
+                  <span class="dot-red"></span>
+                  <span>سطح ۰ · ساختار هلدینگ مادر (هلدینگ طبیعت — شرکت طبیعت سبز پارس کهن)</span>
+                </div>
+                <span class="badge badge-holding-light">ساختار استاندارد شرکت‌های هلدینگ</span>
+              </div>
+
+              <div class="holding-top-wrap">
+                <div id="node-holding-ceo" data-id="holdingCeo" data-hiring="filled" class="node-card node-holding-ceo">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                    <span class="badge badge-holding">هلدینگ مادر / مجمع عمومی</span>
+                    <span class="ltr" style="font-size:12px; font-weight:800; color:#F3BE43;">Tabiat Holding</span>
+                  </div>
+                  <h2>هیئت‌مدیره و مدیرعامل هلدینگ طبیعت</h2>
+                  <div class="person-pill-hero" style="margin-top:6px;">
+                    <img src="assets/board-4.jpg" alt="مهندس مختاریانی" class="avatar-hero" />
+                    <span class="name">مهندس مختاریانی</span>
+                    <span style="opacity:0.86; font-size:12px;">(مدیرعامل هلدینگ طبیعت سبز پارس کهن)</span>
+                  </div>
+                </div>
+
+                <div class="holding-bus">
+                  <div class="holding-bus-h"></div>
+                  <div class="holding-bus-v-right"></div>
+                  <div class="holding-bus-v-center"></div>
+                  <div class="holding-bus-v-left"></div>
+                </div>
+
+                <div class="holding-peers-grid">
+                  <!-- Deputies & Central Holding Staff -->
+                  <div id="node-holding-deputies" data-id="holdingDeputies" data-hiring="filled" class="node-card holding-peer-card">
+                    <div>
+                      <span class="badge badge-holding-light" style="margin-bottom:4px;">ارکان و ستاد هلدینگ مادر</span>
+                      <div class="unit-fa">معاونت‌ها و ستاد مرکزی هلدینگ</div>
+                      <div class="unit-meta">معاونت اجرایی، معاونت فنی و تولید، مالی، حقوقی، IT، بازاریابی، کنترل کیفیت و منابع انسانی</div>
+                    </div>
+                  </div>
+
+                  <!-- Center: Subsidiary Company Status -->
+                  <div class="holding-hub-bridge">
+                    <span class="bridge-pill">شرکت زیرمجموعه مستقل هلدینگ طبیعت</span>
+                    <div class="bridge-text">
+                      شرکت <strong class="brand-bold ltr">Nature Hub</strong> به عنوان یکی از شرکت‌های زیرمجموعه هلدینگ، با شخصیت حقوقی، هیئت‌مدیره و مدیرعامل مستقل فعالیت می‌کند.
+                    </div>
+                  </div>
+
+                  <!-- Sister Companies & Factories -->
+                  <div id="node-holding-ops" data-id="holdingOps" data-hiring="filled" class="node-card holding-peer-card">
+                    <div>
+                      <span class="badge badge-holding-light" style="margin-bottom:4px;">شرکت‌های هم‌گروه و کارخانه‌ها</span>
+                      <div class="unit-fa">سایر شرکت‌های زیرمجموعه هلدینگ طبیعت</div>
+                      <div class="unit-meta">۷ مجتمع کارخانه‌ای، شرکت پخش سراسری (+۸۰ شعبه)، هایمارت، آفتاب دشت پارت، تندیس صنعت و...</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Connector Arrow from Holding to Subsidiary Company -->
+            <div style="display:flex; flex-direction:column; align-items:center;">
+              <div class="v-line-green" style="height: 24px;"></div>
+              <div class="connector-arrow"></div>
+            </div>
+          </div>
+
+          <!-- ==================== LEVEL 1: NATURE HUB SUBSIDIARY COMPANY ==================== -->
+          <div class="company-frame">
+            <div class="company-frame-header">
+              <div style="display:flex; align-items:center; gap:12px;">
+                <img src="assets/nature-hub-logo.png" alt="Nature Hub" class="logo-inline-transparent" />
+                <span style="font-size:15px; font-weight:900; color:var(--tabiat-forest);">
+                  شرکت مرکز نوآوری هلدینگ طبیعت — <span class="brand-title-hub ltr" style="font-size:16.5px;">Nature Hub</span>
+                </span>
+                <span class="badge badge-p1">شخصیت حقوقی مستقل</span>
+              </div>
+              <span class="badge badge-holding-light">ساختار استاندارد: هیئت‌مدیره ← مدیرعامل ← ستاد و صف</span>
+            </div>
+
+            <!-- Board of Directors of Nature Hub -->
+            <div id="node-board" data-id="board" data-hiring="filled" class="node-card node-board">
+              <div class="node-board-title">هیئت‌مدیره شرکت <span class="brand-title-hub ltr" style="font-size:15px;">Nature Hub</span></div>
+              <div class="board-mini-grid">
+                <div class="board-mini-member chairman">
+                  <img src="assets/board-4.jpg" alt="مهندس مختاریانی" class="avatar-sm gold-ring" />
+                  <div>
+                    <div class="person-name" style="font-size:12.5px;">مهندس مختاریانی</div>
+                    <div class="person-role">رئیس هیئت‌مدیره · مدیرعامل هلدینگ</div>
+                  </div>
+                </div>
+                <div class="board-mini-member" style="border-color: var(--tabiat-green); background: #F6FDE9;">
+                  <img src="assets/board-2.jpg" alt="مرتضی دانش" class="avatar-sm" />
+                  <div>
+                    <div class="person-name" style="font-size:12.5px;">مرتضی دانش</div>
+                    <div class="person-role">مدیرعامل و عضو هیئت‌مدیره</div>
+                  </div>
+                </div>
+                <div class="board-mini-member">
+                  <img src="assets/board-1.jpg" alt="دکتر محمود مختاریانی" class="avatar-sm" />
+                  <div>
+                    <div class="person-name" style="font-size:12.5px;">دکتر محمود مختاریانی</div>
+                    <div class="person-role">عضو هیئت‌مدیره</div>
+                  </div>
+                </div>
+                <div class="board-mini-member">
+                  <img src="assets/board-3.jpg" alt="مسعود فارسی" class="avatar-sm" />
+                  <div>
+                    <div class="person-name" style="font-size:12.5px;">مسعود فارسی</div>
+                    <div class="person-role">عضو هیئت‌مدیره</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="v-line-green" style="height: 18px;"></div>
+
+            <!-- CEO of Nature Hub -->
+            <div id="node-ceo" data-id="ceo" data-hiring="filled" class="node-card node-ceo selected">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="badge badge-umbrella">برند مادر · بالاترین رکن اجرایی شرکت</span>
+                <span class="brand-bold-light ltr" style="font-size:15px;">Nature Hub</span>
+              </div>
+              <h2>مدیرعامل شرکت <span class="brand-title-dark ltr" style="font-size:21px;">Nature Hub</span></h2>
+              <div class="person-pill-hero">
+                <img src="assets/board-2.jpg" alt="مرتضی دانش" class="avatar-hero" />
+                <span class="name">مرتضی دانش</span>
+                <span style="opacity:0.85; font-size:12px;">(CEO · Head of Nature Hub)</span>
+              </div>
+            </div>
+
+            <!-- ==================== LEVEL 2: STAFF & SPECIALIZED ARMS ==================== -->
+            <div class="staff-row">
+              <!-- Right Side (in RTL): Innovation Advisory (ACTIVE & FILLED) -->
+              <div class="staff-branch-right">
+                <div id="node-advisory" data-id="advisory" data-group="advisory" data-hiring="filled" class="node-card node-advisory">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:5px;">
+                    <span class="badge badge-advisory">بخش فعال · مشاوره تخصصی</span>
+                    <span class="status-filled">جذب‌شده</span>
+                  </div>
+                  <div class="unit-brand ltr" style="color:#0E4D8A;">Nature Advisory</div>
+                  <div class="unit-fa">مشاوره نوآوری و دانش‌بنیان</div>
+                  <div class="unit-meta">مشاوره دانش‌بنیان شدن شرکت‌های هلدینگ و استارتاپ‌ها، جذب تسهیلات و مسائل نوآوری</div>
+                  <div class="person-box person-box-advisory">
+                    <div style="display:flex; align-items:center; gap:9px;">
+                      <img src="assets/mehdi-nazari.jpg" alt="مهدی نظری" class="avatar-sm" style="border-color:#2A7AC4;" />
+                      <div>
+                        <div class="person-name">مهدی نظری</div>
+                        <div class="person-role">مشاور نوآوری</div>
+                      </div>
+                    </div>
+                    <span class="status-filled">فعال</span>
+                  </div>
+                </div>
+                <div class="staff-connector-blue"></div>
+              </div>
+
+              <!-- Center Spine -->
+              <div class="spine-col">
+                <div class="v-line-green" style="height: 44px;"></div>
+                <div class="spine-node-dot"></div>
+                <div class="v-line-green" style="height: 44px;"></div>
+              </div>
+
+              <!-- Left Side (in RTL): Staff Finance, Valuation & Legal (OPEN P1) -->
+              <div class="staff-branch-left">
+                <div class="staff-connector-gold"></div>
+                <div id="node-staff" data-id="staff" data-group="p1" data-hiring="open" class="node-card node-staff">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:5px;">
+                    <span class="badge badge-staff">بازوی ستادی مستقیم (خط‌چین)</span>
+                    <span class="status-open">اولویت جذب: فوری (P1)</span>
+                  </div>
+                  <div class="unit-brand ltr" style="color:#9A6B00;">Finance, Valuation &amp; Legal</div>
+                  <div class="unit-fa">واحد مالی، تحلیل سرمایه‌گذاری و قراردادها</div>
+                  <div class="unit-meta">ارزش‌گذاری، Due Diligence، تنظیم قراردادها و کنترل بودجه شرکت</div>
+                  <div class="person-box person-box-open">
+                    <div>
+                      <div class="person-name" style="color:#8F1D24;">در انتظار جذب</div>
+                      <div class="person-role">کارشناس ارشد مالی و تحلیل سرمایه‌گذاری</div>
+                    </div>
+                    <span class="badge badge-staff">ستادی</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ==================== LEVEL 3: LINE UNITS (PRIORITIZED) ==================== -->
+            <div class="bus-wrapper">
+              <div class="bus-rail">
+                <div class="bus-line-base"></div>
+                <div class="bus-line-active"></div>
+                <div class="bus-drops">
+                  <div class="bus-drop col-p1"><div class="v-line-green" style="height:100%;"></div></div>
+                  <div class="bus-drop col-p2"><div class="v-line-green" style="height:100%;"></div></div>
+                  <div class="bus-drop col-future"><div class="v-line-muted" style="height:100%;"></div></div>
+                </div>
+              </div>
+
+              <div class="line-units-grid">
+
+                <!-- PRIORITY 1: NATURE VENTURES (CVC) - FILLED -->
+                <div data-group="p1" class="col-p1 priority-box priority-box-p1">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+                    <span class="badge badge-p1">اولویت ۱ · مهم‌ترین محور (فعال)</span>
+                    <span class="status-filled">جذب‌شده</span>
+                  </div>
+                  <div id="node-ventures" data-id="ventures" data-group="p1" data-hiring="filled" class="node-card unit-card unit-card-p1">
+                    <div>
+                      <div class="brand-title-ventures ltr" style="font-size:16px; margin-bottom:2px;">Nature Ventures</div>
+                      <div class="unit-fa">سرمایه‌گذاری خطرپذیر شرکتی (CVC)</div>
+                      <div class="unit-meta">سرمایه‌گذاری در استارتاپ‌های مرحله رشد، ایجاد هم‌افزایی استراتژیک با هلدینگ و معاملات M&amp;A.</div>
+                    </div>
+                    <div class="person-box person-box-filled">
+                      <div style="display:flex; align-items:center; gap:9px;">
+                        <img src="assets/ali-khalili.jpg" alt="علی خلیلی" class="avatar-sm" />
+                        <div>
+                          <div class="person-name">علی خلیلی</div>
+                          <div class="person-role">سرپرست <strong class="ltr">CVC (Nature Ventures)</strong></div>
+                        </div>
+                      </div>
+                      <span class="status-filled">مستقر</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- PRIORITY 2: NATURE LAB (ACCELERATOR) - OPEN -->
+                <div data-group="p2" class="col-p2 priority-box priority-box-p2">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+                    <span class="badge badge-p2">اولویت ۲ · گام بعدی</span>
+                    <span class="status-open">در انتظار جذب (P2)</span>
+                  </div>
+                  <div id="node-lab" data-id="lab" data-group="p2" data-hiring="open" class="node-card unit-card">
+                    <div>
+                      <div class="unit-brand ltr">Nature Lab</div>
+                      <div class="unit-fa">شتابدهنده و آزمایشگاه نوآوری</div>
+                      <div class="unit-meta">جذب تیم‌های اولیه، اعتبارسنجی و تست MVP و آماده‌سازی استارتاپ‌ها (مدل سهامداری ۵ تا ۱۵٪).</div>
+                    </div>
+                    <div class="person-box person-box-open">
+                      <div>
+                        <div class="person-name" style="color:#8F1D24;">در انتظار جذب</div>
+                        <div class="person-role">مدیر شتابدهنده و پورتفولیو (<strong class="ltr">Nature Lab</strong>)</div>
+                      </div>
+                      <span class="status-open">P2</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- OTHER UNITS: EQUAL PRIORITY / FUTURE (NO ORDER) -->
+                <div data-group="future" class="col-future priority-box priority-box-future">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+                    <span class="badge badge-future">واحدهای توسعه آتی</span>
+                    <span class="status-tbc">هم‌سطح · بدون تقدم و تأخر</span>
+                  </div>
+                  <div class="future-2x2">
+                    <div id="node-coworking" data-id="coworking" data-group="future" data-hiring="open" class="node-card future-mini-card">
+                      <div>
+                        <div class="unit-brand-muted ltr">Coworking Space</div>
+                        <div class="unit-fa" style="font-size:12.5px;">فضای کار اشتراکی</div>
+                      </div>
+                      <span class="status-tbc">جذب آتی</span>
+                    </div>
+
+                    <div id="node-academy" data-id="academy" data-group="future" data-hiring="open" class="node-card future-mini-card">
+                      <div>
+                        <div class="unit-brand-muted ltr">Nature Academy</div>
+                        <div class="unit-fa" style="font-size:12.5px;">آکادمی و مهارت‌ها</div>
+                      </div>
+                      <span class="status-tbc">جذب آتی</span>
+                    </div>
+
+                    <div id="node-studio" data-id="studio" data-group="future" data-hiring="open" class="node-card future-mini-card">
+                      <div>
+                        <div class="unit-brand-muted ltr">Nature Studio</div>
+                        <div class="unit-fa" style="font-size:12.5px;">استودیو کسب‌وکار</div>
+                        <div style="font-size:11px; color:var(--tabiat-muted);">سهم ۵۱ تا ۸۰٪</div>
+                      </div>
+                      <span class="status-tbc">جذب آتی</span>
+                    </div>
+
+                    <div id="node-client" data-id="client" data-group="future" data-hiring="open" class="node-card future-mini-card">
+                      <div>
+                        <div class="unit-brand-muted ltr">Venture Client</div>
+                        <div class="unit-fa" style="font-size:12.5px;">مشتری جسور</div>
+                        <div style="font-size:11px; color:var(--tabiat-muted);">نوآوری باز هلدینگ</div>
+                      </div>
+                      <span class="status-tbc">جذب آتی</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- SHARED OPERATIONAL ROLES BAR -->
+            <div class="shared-bar" data-group="p1">
+              <div class="shared-bar-label">
+                نقش‌های مشترک عملیاتی<br/>
+                <span style="font-weight:600; font-size:11.5px; color:var(--tabiat-body);">پشتیبان <strong class="ltr">Nature Ventures</strong> و <strong class="ltr">Nature Lab</strong></span>
+              </div>
+
+              <div id="node-dealflow" data-id="dealflow" data-group="p1" data-hiring="open" class="node-card role-mini-card">
+                <div>
+                  <div class="unit-fa" style="font-size:13px;">متخصص جذب و شبکه‌سازی اکوسیستم</div>
+                  <div class="ltr" style="font-size:11.5px; font-weight:800; color:var(--tabiat-forest);">Deal Flow Manager</div>
+                </div>
+                <span class="status-open">جذب فوری (P1)</span>
+              </div>
+
+              <div id="node-liaison" data-id="liaison" data-group="p2" data-hiring="open" class="node-card role-mini-card">
+                <div>
+                  <div class="unit-fa" style="font-size:13px;">رابط کسب‌وکار و فناوری هلدینگ</div>
+                  <div class="ltr" style="font-size:11.5px; font-weight:800; color:var(--tabiat-forest);">Corporate Liaison</div>
+                </div>
+                <span class="status-open">در انتظار جذب (P2)</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Detail Inspector -->
+      <section id="inspector-card" class="inspector-card" aria-live="polite">
+        <div class="inspector-head">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+            <span id="detail-badge" class="badge badge-p1">مدیرعامل شرکت</span>
+            <h3 id="detail-title" class="inspector-title">مرتضی دانش — مدیرعامل شرکت Nature Hub</h3>
+          </div>
+          <span id="detail-subtitle" class="inspector-sub ltr">CEO · Nature Hub</span>
+        </div>
+        <div class="inspector-grid">
+          <div class="inspector-col">
+            <h4>مأموریت و مسئولیت استراتژیک</h4>
+            <p id="detail-mission"></p>
+          </div>
+          <div class="inspector-col">
+            <h4>جایگاه سازمانی و خط گزارش‌دهی</h4>
+            <p id="detail-reporting"></p>
+          </div>
+          <div class="inspector-col">
+            <h4>وضعیت جذب و اولویت اجرایی</h4>
+            <p id="detail-team"></p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ==================== SECTION 3: STAFFING & HIRING ROADMAP ==================== -->
+  <section id="staffing" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">نقشه وضعیت سرمایه انسانی و اولویت‌بندی جذب</h2>
+          <p class="section-desc">تفکیک دقیق هسته مستقر فعلی شرکت <strong class="brand-bold ltr">Nature Hub</strong> و برنامه اولویت‌بندی جذب پست‌های کلیدی برای تکمیل ساختار عملیاتی.</p>
+        </div>
+      </div>
+
+      <div class="staffing-grid">
+        <!-- Filled Positions -->
+        <div class="staffing-panel filled-panel">
+          <h3>
+            <span>تیم مستقر و جذب‌شده فعلی (۳ نفر)</span>
+            <span class="status-filled">فعال</span>
+          </h3>
+          <div class="staff-list">
+            <div class="staff-item" onclick="focusNode('ceo')">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <img src="assets/board-2.jpg" alt="مرتضی دانش" class="avatar-sm" />
+                  <span class="staff-item-name">مرتضی دانش</span>
+                </div>
+                <span class="badge badge-p1">مدیرعامل · <span class="ltr">Nature Hub</span></span>
+              </div>
+              <div class="staff-item-desc">راهبری کلان شرکت مستقل <strong class="brand-bold ltr">Nature Hub</strong>، مدیریت روابط با هیئت‌مدیره هلدینگ طبیعت و ریاست تیم اجرایی.</div>
+            </div>
+
+            <div class="staff-item" onclick="focusNode('ventures')">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <img src="assets/ali-khalili.jpg" alt="علی خلیلی" class="avatar-sm" />
+                  <span class="staff-item-name">علی خلیلی</span>
+                </div>
+                <span class="badge badge-p1">سرپرست <span class="ltr">Nature Ventures</span> (CVC)</span>
+              </div>
+              <div class="staff-item-desc">راهبری اولویت اول شرکت؛ شناسایی، ارزیابی و اجرای سرمایه‌گذاری‌های خطرپذیر شرکتی (CVC) و معاملات رشد و M&amp;A.</div>
+            </div>
+
+            <div class="staff-item" onclick="focusNode('advisory')">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <img src="assets/mehdi-nazari.jpg" alt="مهدی نظری" class="avatar-sm" style="border-color:#2A7AC4;" />
+                  <span class="staff-item-name">مهدی نظری</span>
+                </div>
+                <span class="badge badge-advisory">مشاور نوآوری · <span class="ltr">Nature Advisory</span></span>
+              </div>
+              <div class="staff-item-desc">ارائه خدمات مشاوره تخصصی دانش‌بنیان شدن، جذب تسهیلات و حمایت‌های نوآوری برای شرکت‌های زیرمجموعه هلدینگ طبیعت و استارتاپ‌ها.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Open Positions (Prioritized & Interactive Drag-and-Drop) -->
+        <div class="staffing-panel">
+          <h3>
+            <span>پست‌های در انتظار جذب و توسعه آتی</span>
+            <span class="drag-hint-bar">⋮⋮ قابل جابه‌جایی با موس (Drag &amp; Drop)</span>
+          </h3>
+          <div id="hiring-priority-list" class="staff-list" data-sortable-group="hiring">
+            <div class="staff-item drag-card" draggable="true" data-card-id="hire-finance">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                  <span class="staff-item-name" data-editable>کارشناس ارشد مالی، تحلیل سرمایه‌گذاری و قراردادها</span>
+                </div>
+                <span class="priority-rank-badge rank-1">اولویت ۱</span>
+              </div>
+              <div class="staff-item-desc" data-editable>بازوی ستادی مستقیم زیر نظر مدیرعامل؛ کلیدی برای ارزش‌گذاری، Due Diligence و قراردادهای <strong class="brand-bold ltr">Nature Ventures</strong>.</div>
+            </div>
+
+            <div class="staff-item drag-card" draggable="true" data-card-id="hire-dealflow">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                  <span class="staff-item-name" data-editable>متخصص جذب و شبکه‌سازی اکوسیستم (<span class="ltr">Deal Flow Manager</span>)</span>
+                </div>
+                <span class="priority-rank-badge rank-2">اولویت ۲</span>
+              </div>
+              <div class="staff-item-desc" data-editable>تأمین جریان مستمر استارتاپ‌ها و فرصت‌های سرمایه‌گذاری برای <strong class="brand-bold ltr">Nature Ventures</strong> و سپس <strong class="brand-bold ltr">Nature Lab</strong>.</div>
+            </div>
+
+            <div class="staff-item drag-card" draggable="true" data-card-id="hire-lab">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                  <span class="staff-item-name" data-editable>مدیر شتابدهنده و پورتفولیو (<span class="ltr">Nature Lab</span>)</span>
+                </div>
+                <span class="priority-rank-badge rank-3">اولویت ۳</span>
+              </div>
+              <div class="staff-item-desc" data-editable>رهبری عملیاتی <strong class="brand-bold ltr">Nature Lab</strong>، راه‌اندازی دوره‌های شتابدهی، تست MVP و مدیریت سبد تیم‌های اولیه.</div>
+            </div>
+
+            <div class="staff-item drag-card" draggable="true" data-card-id="hire-liaison">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                  <span class="staff-item-name" data-editable>رابط کسب‌وکار و فناوری هلدینگ (<span class="ltr">Corporate Liaison</span>)</span>
+                </div>
+                <span class="priority-rank-badge rank-other">اولویت ۴</span>
+              </div>
+              <div class="staff-item-desc" data-editable>اتصال عملیاتی استارتاپ‌ها به ۷ کارخانه، معاونت فنی/تولید و +۸۰ شعبه پخش سراسری هلدینگ طبیعت.</div>
+            </div>
+
+            <div class="staff-item drag-card" draggable="true" data-card-id="hire-future">
+              <div class="staff-item-top">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                  <span class="staff-item-name" data-editable>تیم‌های <span class="ltr">Coworking Space</span>، <span class="ltr">Nature Academy</span>، <span class="ltr">Nature Studio</span> و <span class="ltr">Venture Client</span></span>
+                </div>
+                <span class="priority-rank-badge rank-other">اولویت ۵</span>
+              </div>
+              <div class="staff-item-desc" data-editable>تکمیل ساختار این ۴ واحد پس از تثبیت عملیات <strong class="brand-bold ltr">Nature Ventures</strong> و <strong class="brand-bold ltr">Nature Lab</strong> و متناسب با فرصت‌های بازار.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 4: INVESTMENT THESIS & DEAL FLOW FUNNEL ==================== -->
+  <section id="thesis" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">تز سرمایه‌گذاری <span class="brand-title-ventures ltr">Nature Ventures</span> و قیف جریان معاملات</h2>
+          <p class="section-desc">برخلاف رویکرد پراکنده برخی رقبای بازار، شرکت <strong class="brand-bold ltr">Nature Hub</strong> سرمایه‌گذاری‌های خود را روی ۴ عمود کلیدی و هم‌افزا با دارایی‌های واقعی هلدینگ طبیعت متمرکز می‌کند.</p>
+        </div>
+      </div>
+
+      <div class="thesis-grid">
+        <article class="thesis-card">
+          <div>
+            <span class="badge badge-p1">عمود ۱ · هسته صنعت</span>
+            <h4><span class="ltr">FoodTech &amp; AgriTech</span></h4>
+            <p>فناوری‌های نوین فرآوری غذا، کشاورزی هوشمند و قراردادی، ردیابی کیفیت مزرعه تا سفره، کاهش ضایعات و تولید محصولات سالم و فراسودمند.</p>
+          </div>
+          <div class="thesis-asset">هم‌افزا با: ۷ کارخانه (آمل، ساوه، شیراز، قزوین، مامونیه و...)</div>
+        </article>
+
+        <article class="thesis-card">
+          <div>
+            <span class="badge badge-p1">عمود ۲ · زنجیره تأمین</span>
+            <h4><span class="ltr">Smart Logistics &amp; Distribution</span></h4>
+            <p>بهینه‌سازی ناوگان و مسیریابی، اینترنت اشیاء (IoT) در انبار و حمل‌ونقل، پیش‌بینی تقاضا و کاهش هزینه توزیع مویرگی در سراسر کشور.</p>
+          </div>
+          <div class="thesis-asset">هم‌افزا با: +۸۰ شعبه پخش سراسری و ناوگان توزیع طبیعت</div>
+        </article>
+
+        <article class="thesis-card">
+          <div>
+            <span class="badge badge-p2">عمود ۳ · بازار و فروش</span>
+            <h4><span class="ltr">RetailTech, HoReCa &amp; B2B</span></h4>
+            <p>پلتفرم‌های فروش B2B بنکداری و هورکا (هتل و رستوران)، فناوری‌های خرده‌فروشی هوشمند، وفاداری مشتری و تجارت الکترونیک FMCG.</p>
+          </div>
+          <div class="thesis-asset">هم‌افزا با: برند هایمارت (سلام بازار) و شبکه فروش طبیعت</div>
+        </article>
+
+        <article class="thesis-card">
+          <div>
+            <span class="badge badge-advisory">عمود ۴ · فناوری پشتیبان</span>
+            <h4><span class="ltr">Industrial AI, Packaging &amp; FinTech</span></h4>
+            <p>هوش مصنوعی کنترل کیفیت و نگهداری پیشگویانه خطوط تولید، بسته‌بندی پایدار و فین‌تک زنجیره تأمین (اعتبارسنجی و تأمین مالی مشتریان).</p>
+          </div>
+          <div class="thesis-asset">هم‌افزا با: معاونت فنی/تولید، IT، QC و واحد اعتبارسنجی</div>
+        </article>
+      </div>
+
+      <!-- 5-Step Deal Flow Funnel -->
+      <div style="margin-top:8px;">
+        <h3 style="font-size:16px; font-weight:900; color:var(--tabiat-forest); margin-bottom:12px;">
+          قیف استاندارد جریان معاملات (<span class="ltr">Deal Flow Funnel</span>) از جذب تا سرمایه‌گذاری و پایلوت
+        </h3>
+        <div class="funnel-grid">
+          <div class="funnel-step">
+            <span class="funnel-num">۱</span>
+            <h5>جذب و غربالگری اولیه</h5>
+            <p>پرتال اختصاصی <strong class="ltr">Nature Hub</strong>، رویدادها، اکوسیستم و ارجاع واحدها (<span class="ltr">Deal Flow</span>). هدف: +۵۰ طرح در سال اول.</p>
+          </div>
+          <div class="funnel-step">
+            <span class="funnel-num">۲</span>
+            <h5>ارزیابی هم‌افزایی و مسیر</h5>
+            <p>تعیین مسیر طرح توسط سرپرست <strong class="ltr">Nature Ventures</strong> (علی خلیلی): ورود به <strong>CVC</strong> (مرحله رشد)، <strong>Nature Lab</strong> (MVP) یا پایلوت.</p>
+          </div>
+          <div class="funnel-step">
+            <span class="funnel-num">۳</span>
+            <h5>ارزیابی موشکافانه (<span class="ltr">DD</span>)</h5>
+            <p>ارزش‌گذاری، بررسی مالی، حقوقی و فنی با مشارکت ستاد مالی شرکت و کارشناسان فنی/تولید هلدینگ طبیعت.</p>
+          </div>
+          <div class="funnel-step">
+            <span class="funnel-num">۴</span>
+            <h5>کمیته سرمایه‌گذاری و <span class="ltr">Term Sheet</span></h5>
+            <p>دفاع از طرح در کمیته سرمایه‌گذاری / هیئت‌مدیره <strong class="ltr">Nature Hub</strong>، امضای قرارداد و تزریق سرمایه هوشمند.</p>
+          </div>
+          <div class="funnel-step">
+            <span class="funnel-num">۵</span>
+            <h5>پایلوت، مقیاس‌دهی و خروج</h5>
+            <p>اتصال به کارخانه‌ها و +۸۰ شعبه پخش طبیعت، اخذ تسهیلات از طریق <strong class="ltr">Nature Advisory</strong> و آماده‌سازی برای رشد یا خروج.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 5: GOLRANG COMPETITIVE BENCHMARK ==================== -->
+  <section id="benchmark" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">تحلیل تطبیقی رقیب راهبردی: <span class="ltr">Golrang Ventures</span> در برابر <span class="brand-title-hub ltr">Nature Hub</span></h2>
+          <p class="section-desc">گروه صنعتی گلرنگ (از طریق <strong class="ltr">Golrang Ventures</strong> و صندوق پژوهش و فناوری CVC گلرنگ) مهم‌ترین بنچمارک FMCG کشور است. جدول زیر نشان می‌دهد چه درس‌هایی از گلرنگ می‌گیریم و در چه نقاطی از آن متمایز و جلوتر عمل می‌کنیم.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="strategy-table">
+          <thead>
+            <tr>
+              <th>محور مقایسه</th>
+              <th>الگوی رقیب: گروه صنعتی گلرنگ (<span class="ltr">Golrang Ventures</span>)</th>
+              <th>استراتژی متمایز و هوشمند <span class="ltr">Nature Hub</span> (هلدینگ طبیعت)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-axis">ساختار حقوقی و ابزار مالی</td>
+              <td>تأسیس <strong>صندوق پژوهش و فناوری خطرپذیر شرکتی (CVC Fund)</strong> + استفاده از تأمین مالی جمعی (کرادفاندینگ) برای اهرم کردن سرمایه.</td>
+              <td class="col-nature">شروع چابک به عنوان شرکت مستقل زیرمجموعه هلدینگ با اولویت <strong class="ltr">Nature Ventures</strong> + پیگیری مجوز صندوق CVC و اهرم تسهیلات صندوق نوآوری از طریق <strong class="ltr">Nature Advisory</strong>.</td>
+            </tr>
+            <tr>
+              <td class="col-axis">تمرکز حوزه‌های سرمایه‌گذاری</td>
+              <td>بسیار گسترده و تا حدی پراکنده (از FMCG و لجستیک تا سلامت زنان، بازی موبایل، دارو و انرژی‌های تجدیدپذیر).</td>
+              <td class="col-nature"><strong>تمرکز عمودی دقیق و کم‌ریسک</strong> روی ۴ عمود هم‌افزا با طبیعت (غذا و کشاورزی، لجستیک و پخش، خرده‌فروشی/هایمارت و AI صنعتی) برای بیشینه‌سازی نرخ موفقیت.</td>
+            </tr>
+            <tr>
+              <td class="col-axis">برگ برنده پول هوشمند (<span class="ltr">Smart Money</span>)</td>
+              <td>اتصال استارتاپ‌ها به فروشگاه‌های زنجیره‌ای افق کوروش، اکالا و زیرساخت‌های گروه گلرنگ.</td>
+              <td class="col-nature">دسترسی مستقیم به <strong>۷ مجتمع کارخانه‌ای</strong> (بزرگ‌ترین کارخانه تن ماهی و برنج خاورمیانه)، <strong>+۸۰ شعبه پخش سراسری</strong>، هایمارت و شبکه صادرات بین‌المللی طبیعت.</td>
+            </tr>
+            <tr>
+              <td class="col-axis">مزیت منحصربه‌فرد و درآمد سریع</td>
+              <td>تمرکز اصلی روی بازدهی بلندمدت سهام استارتاپ‌ها و شتابدهی (با دوره بازگشت سرمایه چندساله).</td>
+              <td class="col-nature">وجود واحد فعال <strong class="ltr">Nature Advisory</strong> (مهدی نظری) از روز اول جهت دانش‌بنیان کردن شرکت‌های هلدینگ، جذب تسهیلات و خلق ارزش مالی سریع (Quick Win) در سال اول.</td>
+            </tr>
+            <tr>
+              <td class="col-axis">جذب طرح و برندینگ اکوسیستم</td>
+              <td>پرتال اختصاصی دریافت Pitch Deck در <span class="ltr">golrangventures.com</span> و حضور پررنگ در رویدادهای اکوسیستم.</td>
+              <td class="col-nature">راه‌اندازی پرتال رسمی دریافت طرح <strong class="ltr">Nature Hub</strong> در ۳۰ روز اول و برندسازی تخصصی به عنوان «مقصد اول استارتاپ‌های غذا، کشاورزی و پخش ایران».</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 6: REVENUE MODEL & GOVERNANCE CHARTER ==================== -->
+  <section id="governance" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">مدل پایداری مالی و آیین‌نامه حاکمیتی (کمیته سرمایه‌گذاری)</h2>
+          <p class="section-desc">پیشنهاد ساختار درآمدی شرکت مستقل <strong class="brand-bold ltr">Nature Hub</strong> و حدود اختیارات سه‌سطحی جهت تصویب در اولین جلسه هیئت‌مدیره.</p>
+        </div>
+      </div>
+
+      <div class="dual-grid">
+        <!-- Financial & Revenue Model -->
+        <div class="exec-box">
+          <h3>
+            <span>مدل درآمدی و تأمین مالی شرکت مستقل <span class="brand-title-hub ltr" style="font-size:17px;">Nature Hub</span></span>
+            <span class="badge badge-p1">پیشنهاد مالی</span>
+          </h3>
+          <ul class="exec-list">
+            <li>
+              <strong>۱. کارمزد مدیریت سرمایه (<span class="ltr">Management Fee</span>)</strong>
+              تأمین بودجه عملیاتی سالانه شرکت از محل کارمزد مدیریت تعهد سرمایه صندوق <strong class="ltr">Nature Ventures</strong> (استاندارد ۲ تا ۳ درصد سالانه یا بودجه عملیاتی مصوب هلدینگ در سال اول).
+            </li>
+            <li>
+              <strong>۲. درآمد خدمات و کارمزد موفقیت <span class="ltr">Nature Advisory</span> (جریان نقد سریع)</strong>
+              دریافت حق مشاوره و کارمزد موفقیت از محل اخذ گواهی دانش‌بنیان، معافیت‌های مالیاتی و تسهیلات کم‌بهره برای شرکت‌های زیرمجموعه هلدینگ و مشتریان بیرونی.
+            </li>
+            <li>
+              <strong>۳. بازدهی سهام و سود عملکرد (<span class="ltr">Capital Gain &amp; Carry</span>)</strong>
+              ارزش‌افزوده سهام شرکت در استارتاپ‌های <strong class="ltr">Nature Ventures</strong> و <strong class="ltr">Nature Lab</strong> (سهم ۵ تا ۱۵٪) هنگام خروج (Exit)، تملیک توسط هلدینگ یا راندهای بعدی.
+            </li>
+            <li>
+              <strong>۴. پیشنهاد ساختار صندوق پژوهش و فناوری CVC (درس از گلرنگ)</strong>
+              بررسی اخذ مجوز صندوق CVC یا همکاری با صندوق‌های موجود برای استفاده از معافیت‌های مالیاتی قانون جهش تولید دانش‌بنیان و اهرم کردن منابع هلدینگ.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Investment Committee Governance -->
+        <div class="exec-box">
+          <h3>
+            <span>حاکمیت و حدود اختیارات کمیته سرمایه‌گذاری (<span class="ltr">IC Charter</span>)</span>
+            <span class="badge badge-staff">حاکمیت شرکتی</span>
+          </h3>
+          <ul class="exec-list">
+            <li>
+              <strong>سطح ۱ · غربالگری، مشاوره و پایلوت (اختیار مدیرعامل)</strong>
+              تصمیم‌گیری توسط <strong>مرتضی دانش</strong> (مدیرعامل) با پیشنهاد <strong>علی خلیلی</strong> (CVC) و <strong>مهدی نظری</strong> (مشاوره نوآوری) جهت ورود به ارزیابی، امضای NDA و قراردادهای مشاوره.
+            </li>
+            <li>
+              <strong>سطح ۲ · سرمایه‌گذاری‌های بذری و <span class="ltr">Nature Lab</span> (کمیته سرمایه‌گذاری)</strong>
+              تصویب سرمایه‌گذاری‌های کوچک و شتابدهی پس از ارائه گزارش <span class="ltr">Due Diligence</span> توسط ستاد مالی با حضور مدیرعامل، سرپرست CVC و نماینده مالی/فنی.
+            </li>
+            <li>
+              <strong>سطح ۳ · معاملات رشد <span class="ltr">Nature Ventures</span> و <span class="ltr">M&amp;A</span> (هیئت‌مدیره)</strong>
+              تصویب نهایی تیکت‌های بزرگ سرمایه‌گذاری و تملیک در هیئت‌مدیره شرکت <strong class="ltr">Nature Hub</strong> (مهندس مختاریانی، مرتضی دانش، دکتر محمود مختاریانی، مسعود فارسی).
+            </li>
+            <li>
+              <strong>اصل استقلال ارزیابی مالی (خط‌چین ستادی)</strong>
+              هیچ طرحی بدون گزارش مستقل ارزش‌گذاری و <span class="ltr">Due Diligence</span> از واحد مالی/حقوقی ستادی به جلسه تصویب هیئت‌مدیره ارسال نمی‌شود.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 6.5: SCIENCE & TECHNOLOGY PARK ESTABLISHMENT ==================== -->
+  <section id="stp-establishment" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">اولویت استقرار <span class="brand-title-hub ltr">Nature Hub</span> در پارک‌های علم و فناوری</h2>
+          <p class="section-desc">استقرار فیزیکی و حقوقی مرکز نوآوری در بستر یکی از <strong>پارک‌های علم و فناوری برتر کشور</strong> یکی از اولویت‌های کلیدی برای بهره‌مندی از مزایای قانونی، معافیت‌های مالیاتی و دسترسی مستقیم به جریان فناوری و استعدادهای دانشگاهی است.</p>
+        </div>
+      </div>
+
+      <!-- Current Progress Banner -->
+      <div class="stp-banner">
+        <div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:6px;">
+            <span class="badge badge-staff">گام ۱ در دست اقدام · مرحله ارزیابی و انتخاب</span>
+            <span class="badge badge-holding-light">نخستین جلسه: پارک علم و فناوری دانشگاه تربیت مدرس</span>
+          </div>
+          <div style="font-size:14.5px; font-weight:800; color:var(--tabiat-deep);">
+            انتخاب نهایی پارک هدف هنوز انجام نشده است؛ جلسه اول با رئیس پارک علم و فناوری دانشگاه تربیت مدرس برگزار شده و بررسی سایر پارک‌های بالقوه جهت مقایسه و تصمیم‌گیری نهایی در دستور کار است.
+          </div>
+        </div>
+        <div style="font-size:12.5px; font-weight:700; color:var(--tabiat-forest); background:rgba(255,255,255,0.85); padding:8px 14px; border-radius:12px; border:1px solid #CBE0B8;">
+          اقدام بعدی: ارزیابی سایر پارک‌های هدف و جمع‌بندی ماتریس انتخاب
+        </div>
+      </div>
+
+      <!-- Strategic Benefits of STP Location -->
+      <div class="stp-benefits">
+        <div class="stp-benefit-card">
+          <strong>۱. مزایای قانونی و معافیت مالیاتی</strong>
+          <p>بهره‌مندی از امتیازات مناطق آزاد و معافیت‌های مالیاتی ماده ۹ قانون پارک‌ها برای فعالیت‌های فناورانه و نوآورانه.</p>
+        </div>
+        <div class="stp-benefit-card">
+          <strong>۲. هم‌راستایی علمی و Deal Flow تخصصی</strong>
+          <p>انتخاب پارکی با بیشترین هم‌افزایی در <strong>صنایع غذایی، کشاورزی، لجستیک و هوش مصنوعی</strong> جهت تأمین جریان استارتاپ و فناوری برای طبیعت.</p>
+        </div>
+        <div class="stp-benefit-card">
+          <strong>۳. هم‌افزایی با <span class="ltr">Nature Advisory</span></strong>
+          <p>تسهیل پرونده‌های دانش‌بنیان، دسترسی نزدیک‌تر به معاونت علمی و صندوق‌های پژوهش و فناوری برای شرکت‌های هلدینگ و استارتاپ‌ها.</p>
+        </div>
+        <div class="stp-benefit-card">
+          <strong>۴. بستر آماده برای <span class="ltr">Nature Lab</span> و <span class="ltr">Coworking</span></strong>
+          <p>استقرار چابک دفتر مرکزی تیم <strong class="ltr">Nature Hub</strong> و فراهم‌سازی فضای استاندارد برای پذیرش تیم‌های شتابدهی در فاز بعدی.</p>
+        </div>
+      </div>
+
+      <!-- 5-Step Settlement Phasing -->
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px;">
+        <h3 style="font-size:16px; font-weight:900; color:var(--tabiat-forest); margin:0;">
+          روال مرحله‌بندی‌شده از انتخاب پارک هدف تا استقرار کامل (۵ گام اجرایی)
+        </h3>
+        <span class="drag-hint-bar">⋮⋮ گام‌ها با موس قابل جابه‌جایی هستند</span>
+      </div>
+      <div id="stp-steps-list" class="stp-steps-grid" data-sortable-group="stp">
+        <article class="stp-step in-progress drag-card" draggable="true" data-card-id="stp-1">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+              <div style="display:flex; align-items:center; gap:6px;">
+                <span class="drag-handle">⋮⋮</span>
+                <span class="badge badge-staff stp-step-num">گام ۱</span>
+              </div>
+              <span class="badge badge-staff">در دست اقدام</span>
+            </div>
+            <h4 data-editable>ارزیابی پتانسیل‌ها و انتخاب پارک هدف</h4>
+            <p data-editable>برگزاری جلسات مذاکره با پارک‌های علم و فناوری بالقوه (تاکنون: <strong>جلسه اول با رئیس پارک دانشگاه تربیت مدرس</strong>)، مقایسه شرایط، فضا و هم‌راستایی صنعتی و <strong>انتخاب نهایی پارک مقصد</strong>.</p>
+          </div>
+          <div class="stp-owner" data-editable>مسئول: مرتضی دانش + مهدی نظری</div>
+        </article>
+
+        <article class="stp-step drag-card" draggable="true" data-card-id="stp-2">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+              <div style="display:flex; align-items:center; gap:6px;">
+                <span class="drag-handle">⋮⋮</span>
+                <span class="badge badge-p2 stp-step-num">گام ۲</span>
+              </div>
+              <span class="status-tbc">پس از انتخاب نهایی</span>
+            </div>
+            <h4 data-editable>پروپوزال رسمی و امضای تفاهم‌نامه (MoU)</h4>
+            <p data-editable>ارائه سند استراتژی و طرح استقرار مرکز نوآوری به پارک منتخب، نهایی‌سازی چارچوب همکاری مشترک و امضای تفاهم‌نامه رسمی همکاری.</p>
+          </div>
+          <div class="stp-owner" data-editable>مسئول: مدیرعامل + مشاور نوآوری</div>
+        </article>
+
+        <article class="stp-step drag-card" draggable="true" data-card-id="stp-3">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+              <div style="display:flex; align-items:center; gap:6px;">
+                <span class="drag-handle">⋮⋮</span>
+                <span class="badge badge-p2 stp-step-num">گام ۳</span>
+              </div>
+              <span class="status-tbc">پذیرش رسمی</span>
+            </div>
+            <h4 data-editable>شورای پذیرش و تخصیص فضا</h4>
+            <p data-editable>دفاع از طرح در شورای پذیرش پارک منتخب، اخذ مجوز رسمی استقرار، انتخاب و تحویل فضای فیزیکی مناسب و ثبت نشانی رسمی جهت فعال‌سازی مزایای قانونی.</p>
+          </div>
+          <div class="stp-owner" data-editable>مسئول: مدیرعامل + مشاور نوآوری</div>
+        </article>
+
+        <article class="stp-step drag-card" draggable="true" data-card-id="stp-4">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+              <div style="display:flex; align-items:center; gap:6px;">
+                <span class="drag-handle">⋮⋮</span>
+                <span class="badge badge-p2 stp-step-num">گام ۴</span>
+              </div>
+              <span class="status-tbc">فاز تجهیز</span>
+            </div>
+            <h4 data-editable>تجهیز، برندینگ و انتقال تیم</h4>
+            <p data-editable>آماده‌سازی فضای اختصاصی با هویت بصری <strong class="ltr">Nature Hub</strong> و هلدینگ طبیعت و استقرار کامل تیم اجرایی (مدیرعامل، سرپرست CVC، مشاور نوآوری و تیم جذب‌شده).</p>
+          </div>
+          <div class="stp-owner" data-editable>مسئول: تیم اجرایی Nature Hub</div>
+        </article>
+
+        <article class="stp-step drag-card" draggable="true" data-card-id="stp-5">
+          <div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+              <div style="display:flex; align-items:center; gap:6px;">
+                <span class="drag-handle">⋮⋮</span>
+                <span class="badge badge-advisory stp-step-num">گام ۵</span>
+              </div>
+              <span class="status-tbc">بهره‌برداری</span>
+            </div>
+            <h4 data-editable>افتتاح رسمی و اتصال به اکوسیستم پارک</h4>
+            <p data-editable>افتتاح رسمی با حضور هیئت‌مدیره هلدینگ طبیعت و ریاست پارک منتخب، تعریف چالش‌های فناورانه کارخانه‌ها برای هسته‌های فناور و آغاز جذب <strong class="ltr">Nature Ventures</strong> و <strong class="ltr">Nature Lab</strong>.</p>
+          </div>
+          <div class="stp-owner" data-editable>مسئول: کل تیم + هلدینگ طبیعت</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 7: 90-DAY ACTION ROADMAP ==================== -->
+  <section id="roadmap" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">نقشه راه اجرایی ۹۰ روزه (متناسب با تیم مستقر فعلی)</h2>
+          <p class="section-desc">هر اقدام در یک باکس شماره‌دار مستقل قرار دارد؛ در جلسه هیئت‌مدیره می‌توانید هر باکس را با موس بگیرید و <strong>درون همان بازه یا به بازه ۳۰، ۶۰ یا ۹۰ روز دیگر جابه‌جا کنید</strong> تا شماره‌گذاری و ترتیب به‌صورت خودکار و زنده به‌روزرسانی شود.</p>
+        </div>
+        <span class="drag-hint-bar">⋮⋮ باکس‌ها را بین ۳۰، ۶۰ و ۹۰ روز بکشید و رها کنید</span>
+      </div>
+
+      <div class="roadmap-grid">
+        <article class="roadmap-card day30">
+          <div>
+            <span class="badge badge-p1">۳۰ روز اول · اولویت اول: ثبت و مجوز CVC</span>
+            <h4>ثبت شرکت CVC، دریافت مجوز و تثبیت حاکمیت</h4>
+            <div id="roadmap-col-30" class="roadmap-task-list" data-sortable-group="roadmap">
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-1">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۱</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+                </span>
+                <div class="task-box-body" data-editable><strong>اولویت اول:</strong> ثبت رسمی شرکت <strong class="ltr">CVC (Nature Ventures)</strong>، نهایی‌سازی اساسنامه و آغاز فرآیند <strong>دریافت مجوزهای قانونی</strong> (صندوق خطرپذیر شرکتی / مجوزهای مرتبط).</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-2">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۲</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>ارزیابی سایر پارک‌های علم و فناوری بالقوه (علاوه بر جلسه اول با دانشگاه تربیت مدرس) و <strong>انتخاب نهایی پارک مقصد</strong> جهت استقرار.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-3">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۳</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>تصویب این سند استراتژی، بودجه سال اول و آیین‌نامه کمیته سرمایه‌گذاری در هیئت‌مدیره <strong class="ltr">Nature Hub</strong>.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-4">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۴</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>آغاز جذب فوری (P1) <strong>کارشناس ارشد مالی/ارزش‌گذاری</strong> و <strong class="ltr">Deal Flow Manager</strong> + عارضه‌یابی دانش‌بنیان ۳ شرکت هلدینگ توسط <strong>مهدی نظری</strong>.</div>
+              </div>
+            </div>
+          </div>
+          <div class="pillar-kpi" data-editable>خروجی روز ۳۰: ثبت شرکت CVC و تشکیل پرونده مجوز + تصویب هیئت‌مدیره + انتخاب پارک هدف</div>
+        </article>
+
+        <article class="roadmap-card day60">
+          <div>
+            <span class="badge badge-p2">روز ۳۱ تا ۶۰ · تکمیل مجوز و قیف CVC</span>
+            <h4>پیگیری مجوز، فعال‌سازی <span class="brand-title-ventures ltr" style="font-size:15.5px;">Nature Ventures</span> و پرونده‌های دانش‌بنیان</h4>
+            <div id="roadmap-col-60" class="roadmap-task-list" data-sortable-group="roadmap">
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-5">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۱</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>پیگیری مستمر فرآیند <strong>اخذ مجوز رسمی CVC</strong>، امضای تفاهم‌نامه و دفاع در <strong>شورای پذیرش پارک منتخب</strong> برای تخصیص فضا و راه‌اندازی پرتال دریافت طرح <strong class="ltr">Nature Ventures</strong>.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-6">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۲</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>غربالگری +۲۰ استارتاپ توسط <strong>علی خلیلی</strong> و ورود ۳ تا ۵ طرح منتخب به مرحله <strong class="ltr">Due Diligence</strong>.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-7">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۳</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>شروع رسمی ثبت پرونده دانش‌بنیان و درخواست تسهیلات برای اولین شرکت‌های گروه طبیعت و طراحی <strong>بسته رسانه‌ای (PR Kit) و سناریوی رویداد رونمایی برند</strong>.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-8">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۴</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>استخراج فهرست نیازهای فناورانه از معاونت فنی، IT و پخش هلدینگ و جذب مدیر <strong class="ltr">Nature Lab</strong>.</div>
+              </div>
+            </div>
+          </div>
+          <div class="pillar-kpi" data-editable>خروجی روز ۶۰: پیشرفت قطعی مجوز CVC + پرتال فعال + ۳ طرح در DD پیشرفته + آمادگی رویداد رونمایی</div>
+        </article>
+
+        <article class="roadmap-card day90">
+          <div>
+            <span class="badge badge-staff">روز ۶۱ تا ۹۰ · رونمایی برند، اولین معاملات و شتابدهی</span>
+            <h4>اخذ مجوز، رویداد رونمایی برند و امضای <span class="ltr">Term Sheet</span></h4>
+            <div id="roadmap-col-90" class="roadmap-task-list" data-sortable-group="roadmap">
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-9">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۱</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>نهایی‌سازی مجوز و آغاز عملیات رسمی سرمایه‌گذاری در چارچوب حقوقی شرکت <strong class="ltr">CVC (Nature Ventures)</strong>.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-10">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۲</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                </span>
+                <div class="task-box-body" data-editable><strong>رونمایی رسمی از برند <strong class="ltr">Nature Hub</strong> و <strong class="ltr">Nature Ventures</strong></strong> (بلافاصله پس از دریافت مجوز) از طریق <strong>برگزاری رویداد رسمی و کمپین PR قوی در اکوسیستم</strong>، رسانه‌های فناوری و صنعت غذا جهت جهش در جذب <strong class="ltr">Deal Flow</strong>.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-11">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۳</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>ارائه اولین ۱ تا ۲ طرح نهایی <strong class="ltr">Nature Ventures</strong> در هیئت‌مدیره، امضای اولین <strong class="ltr">Term Sheet</strong> و اجرای اولین پایلوت در کارخانه‌ها یا پخش طبیعت.</div>
+              </div>
+              <div class="task-box drag-card" draggable="true" data-card-id="rm-12">
+                <span class="drag-handle" title="بکشید و جابه‌جا کنید">⋮⋮</span>
+                <span class="task-num-badge">۴</span>
+                <span class="task-icon-badge" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                </span>
+                <div class="task-box-body" data-editable>انتشار فراخوان دوره اول <strong class="ltr">Nature Lab</strong> و ارائه گزارش عملکرد ۹۰ روزه به هیئت‌مدیره هلدینگ.</div>
+              </div>
+            </div>
+          </div>
+          <div class="pillar-kpi" data-editable>خروجی روز ۹۰: رویداد و PR رونمایی رسمی برند + اولین Term Sheet + اولین پایلوت هلدینگی</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabiat-Style Footer -->
+  <footer class="footer-main">
+    <div class="container footer-grid">
+      <div style="display:flex; align-items:center; gap:16px;">
+        <img src="assets/nature-hub-logo-light.png" alt="Nature Hub Logo" class="logo-footer-transparent" />
+        <div>
+          <div class="footer-brand">شرکت مرکز نوآوری هلدینگ طبیعت · <span class="brand-title-dark ltr" style="font-size:17px;">Nature Hub</span></div>
+          <div class="footer-note">سند استراتژی و چارت سازمانی شرکت مستقل زیرمجموعه هلدینگ طبیعت (طبیعت سبز پارس کهن)</div>
+        </div>
+      </div>
+      <div class="footer-pills">
+        <span class="footer-pill ltr">Nature Ventures (P1)</span>
+        <span class="footer-pill ltr">Nature Lab (P2)</span>
+        <span class="footer-pill ltr">Nature Advisory</span>
+        <span class="footer-pill ltr">Coworking · Academy · Studio · Venture Client</span>
+      </div>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <div class="container">
+      سند رسمی استراتژی شرکت <strong>Nature Hub</strong> — مدیرعامل: <strong>مرتضی دانش</strong> · زیرمجموعه <strong>هلدینگ طبیعت</strong>
+    </div>
+  </div>
+
+  <div id="save-toast" class="save-toast">تغییرات با موفقیت ذخیره شد ✓</div>
+
+  <script>
+    const NODE_DATA = {
+      holdingCeo: {
+        badge: 'سطح ۰ · هلدینگ مادر',
+        badgeClass: 'badge-holding-light',
+        mode: 'holding',
+        title: 'هیئت‌مدیره و مدیرعامل هلدینگ طبیعت (شرکت طبیعت سبز پارس کهن)',
+        subtitle: 'Tabiat Holding · Parent Group',
+        mission: 'سهامدار اصلی و مجمع عمومی شرکت مستقل Nature Hub؛ تعیین سیاست‌های کلان گروه، تخصیص سرمایه صندوق CVC و ایجاد هم‌افزایی میان شرکت‌های زیرمجموعه.',
+        reporting: 'Nature Hub به عنوان یک شرکت حقوقی مستقل در زمره شرکت‌های زیرمجموعه هلدینگ طبیعت قرار می‌گیرد.',
+        team: 'مدیریت عامل هلدینگ: جناب آقای مهندس مختاریانی (به همراه دفتر مدیرعامل و مشاوران عالی).'
+      },
+      holdingDeputies: {
+        badge: 'سطح ۰ · ستاد هلدینگ مادر',
+        badgeClass: 'badge-holding-light',
+        mode: 'holding',
+        title: 'معاونت‌ها و واحدهای ستادی هلدینگ طبیعت',
+        subtitle: 'Holding Deputies & Corporate Staff',
+        mission: 'شامل معاونت اجرایی، معاونت فنی و تولید، مالی، حقوقی، فناوری اطلاعات (IT)، بازاریابی، کنترل کیفیت (QC)، منابع انسانی و بازرگانی هلدینگ.',
+        reporting: 'همکاری راهبردی با Nature Hub برای هم‌ترازی مالی/حقوقی، احصای نیازهای فناورانه و پشتیبانی از دانش‌بنیان‌شدن واحدها.',
+        team: 'واحدهای مرجع جهت تعامل مستقیم با واحد مشاوره نوآوری (مهدی نظری) و Corporate Liaison.'
+      },
+      holdingOps: {
+        badge: 'سطح ۰ · شرکت‌های هم‌گروه',
+        badgeClass: 'badge-holding-light',
+        mode: 'holding',
+        title: 'سایر شرکت‌های زیرمجموعه، کارخانه‌ها و پخش سراسری طبیعت',
+        subtitle: 'Sister Companies · 7 Factories · +80 Branches',
+        mission: 'مجموعه شرکت‌ها و کارخانه‌های تولیدی (آمل، شیراز، ساوه، ورامین، مامونیه، خوزستان، قزوین)، شرکت پخش سراسری طبیعت، هایمارت، آفتاب دشت پارت، تندیس صنعت و...',
+        reporting: 'بستر اصلی تست پایلوت استارتاپ‌های Nature Ventures و Nature Lab و مخاطب اصلی خدمات مشاوره دانش‌بنیان و تسهیلات Nature Advisory.',
+        team: 'بیش از ۵,۰۰۰ نیروی انسانی و بیش از ۸۰ شعبه فروش در سراسر کشور.'
+      },
+      board: {
+        badge: 'حاکمیت شرکتی · Nature Hub',
+        badgeClass: 'badge-holding-light',
+        mode: 'holding',
+        title: 'هیئت‌مدیره شرکت مستقل Nature Hub',
+        subtitle: 'Board of Directors · Nature Hub Co.',
+        mission: 'تصویب برنامه استراتژیک، بودجه عملیاتی سالانه، ساختار حقوقی سرمایه‌گذاری‌ها و نظارت عالیه بر عملکرد شرکت Nature Hub.',
+        reporting: 'منتخب مجمع عمومی (هلدینگ طبیعت) و بالادست مستقیم مدیرعامل شرکت Nature Hub.',
+        team: 'اعضا: مهندس مختاریانی (رئیس هیئت‌مدیره)، مرتضی دانش (مدیرعامل و عضو هیئت‌مدیره)، دکتر محمود مختاریانی (عضو هیئت‌مدیره) و مسعود فارسی (عضو هیئت‌مدیره).'
+      },
+      ceo: {
+        badge: 'مدیرعامل شرکت · مستقر',
+        badgeClass: 'badge-p1',
+        mode: 'default',
+        title: 'مرتضی دانش — مدیرعامل شرکت Nature Hub',
+        subtitle: 'CEO · Head of Nature Hub',
+        mission: 'راهبری کلان و اجرایی شرکت مستقل Nature Hub، مدیریت مستقیم اولویت‌های سرمایه‌گذاری (Nature Ventures) و شتابدهی (Nature Lab)، توسعه همکاری با هلدینگ و جذب تیم کلیدی.',
+        reporting: 'بالاترین مقام اجرایی شرکت Nature Hub با گزارش‌دهی مستقیم به هیئت‌مدیره شرکت و مدیرعامل هلدینگ طبیعت.',
+        team: 'وضعیت: مستقر و فعال (مرتضی دانش) — راهبر مستقیم علی خلیلی (CVC)، مهدی نظری (مشاوره نوآوری) و تیم آتی.'
+      },
+      ventures: {
+        badge: 'اولویت ۱ (مهم‌ترین محور) · فعال',
+        badgeClass: 'badge-p1',
+        mode: 'default',
+        title: 'Nature Ventures — سرمایه‌گذاری خطرپذیر شرکتی (CVC)',
+        subtitle: 'Priority 1 · Lead: Ali Khalili',
+        mission: 'اولویت اول و مهم‌ترین بازوی خلق ارزش Nature Hub؛ تمرکز بر سرمایه‌گذاری در استارتاپ‌های مرحله رشد، تملیک‌های استراتژیک (M&A) و هم‌افزایی با زنجیره ارزش هلدینگ طبیعت.',
+        reporting: 'بازوی صف اولویت اول با گزارش‌دهی مستقیم به مدیرعامل شرکت Nature Hub (مرتضی دانش).',
+        team: 'سرپرست CVC جذب‌شده و مستقر: علی خلیلی · نیازمند پشتیبانی فوری از کارشناس ارشد مالی و Deal Flow Manager.'
+      },
+      lab: {
+        badge: 'اولویت ۲ · در انتظار جذب',
+        badgeClass: 'badge-p2',
+        mode: 'default',
+        title: 'Nature Lab — شتابدهنده و آزمایشگاه نوآوری',
+        subtitle: 'Priority 2 · Accelerator & MVP Lab',
+        mission: 'اولویت دوم شرکت؛ جذب تیم‌های اولیه، تست سریع MVP، منتورینگ و پرورش استارتاپ‌ها با مدل سهامداری ۵ تا ۱۵ درصد جهت تغذیه قیف Nature Ventures.',
+        reporting: 'بازوی صف اولویت دوم زیر نظر مدیرعامل شرکت Nature Hub.',
+        team: 'وضعیت: در انتظار جذب مدیر شتابدهنده و پورتفولیو (اولویت استخدام P2).'
+      },
+      advisory: {
+        badge: 'واحد فعال · جذب‌شده',
+        badgeClass: 'badge-advisory',
+        mode: 'advisory',
+        title: 'Nature Advisory — واحد مشاوره نوآوری و دانش‌بنیان',
+        subtitle: 'Active Unit · Lead: Mehdi Nazari',
+        mission: 'ارائه مشاوره تخصصی برای دانش‌بنیان کردن شرکت‌های زیرمجموعه هلدینگ طبیعت و استارتاپ‌ها، پیگیری امور نوآوری و جذب تسهیلات، گرنت‌ها و معافیت‌های قانونی.',
+        reporting: 'واحد تخصصی فعال زیر نظر مستقیم مدیرعامل شرکت Nature Hub (مرتضی دانش) با تعامل مستمر با شرکت‌های گروه طبیعت.',
+        team: 'مشاور نوآوری جذب‌شده و مستقر: مهدی نظری (فعال).'
+      },
+      staff: {
+        badge: 'بازوی ستادی (خط‌چین) · جذب فوری',
+        badgeClass: 'badge-staff',
+        mode: 'staff',
+        title: 'واحد مالی، تحلیل سرمایه‌گذاری و قراردادها',
+        subtitle: 'Finance, Valuation & Legal · Open (P1)',
+        mission: 'ارزش‌گذاری استارتاپ‌ها، انجام Due Diligence مالی و حقوقی، تنظیم Term Sheet و قراردادهای سرمایه‌گذاری و کنترل بودجه شرکت مستقل Nature Hub.',
+        reporting: 'بازوی ستادی مستقل (خط‌چین) با گزارش مستقیم به مدیرعامل (مرتضی دانش) جهت حفظ انضباط مالی.',
+        team: 'وضعیت: در انتظار جذب — اولویت استخدام فوری (P1) برای پشتیبانی از معاملات Nature Ventures.'
+      },
+      dealflow: {
+        badge: 'نقش مشترک عملیاتی · جذب فوری',
+        badgeClass: 'badge-p1',
+        mode: 'default',
+        title: 'متخصص جذب و شبکه‌سازی اکوسیستم (Deal Flow Manager)',
+        subtitle: 'Shared Role (Ventures & Lab) · Open (P1)',
+        mission: 'ایجاد و مدیریت قیف مستمر جذب استارتاپ‌ها، تعامل با صندوق‌ها، شتابدهنده‌ها و دانشگاه‌ها و غربالگری اولیه طرح‌ها برای Nature Ventures و Nature Lab.',
+        reporting: 'نقش مشترک عملیاتی پشتیبان Nature Ventures (اولویت ۱) و Nature Lab (اولویت ۲).',
+        team: 'وضعیت: در انتظار جذب — اولویت استخدام فوری (P1).'
+      },
+      liaison: {
+        badge: 'نقش مشترک عملیاتی · جذب بالا',
+        badgeClass: 'badge-p2',
+        mode: 'default',
+        title: 'رابط کسب‌وکار و فناوری هلدینگ (Corporate Liaison)',
+        subtitle: 'Holding Integration Role · Open (P2)',
+        mission: 'استخراج چالش‌های فناورانه ۷ مجتمع کارخانه‌ای، پخش سراسری (+۸۰ شعبه) و واحدهای IT/فنی هلدینگ و تسهیل اجرای پایلوت استارتاپ‌ها.',
+        reporting: 'پل اجرایی بین شرکت Nature Hub و شرکت‌ها و کارخانه‌های هلدینگ طبیعت.',
+        team: 'وضعیت: در انتظار جذب — اولویت استخدام بالا (P2).'
+      },
+      coworking: {
+        badge: 'واحد توسعه آتی · بدون تقدم و تأخر',
+        badgeClass: 'badge-future',
+        mode: 'default',
+        title: 'Coworking Space — فضای کار اشتراکی',
+        subtitle: 'Future Unit · Equal Priority',
+        mission: 'توسعه فضای کار فیزیکی مدرن برای استقرار تیم‌های شتابدهنده، استارتاپ‌ها و ایجاد جامعه نوآوری پیرامون برند طبیعت.',
+        reporting: 'واحد صف آتی شرکت Nature Hub (هم‌سطح با سایر واحدهای آتی و بدون اولویت ترتیبی اجباری).',
+        team: 'وضعیت: جذب تیم در زمان راه‌اندازی واحد (آتی).'
+      },
+      academy: {
+        badge: 'واحد توسعه آتی · بدون تقدم و تأخر',
+        badgeClass: 'badge-future',
+        mode: 'default',
+        title: 'Nature Academy — آکادمی و توسعه مهارت‌ها',
+        subtitle: 'Future Unit · Equal Priority',
+        mission: 'برگزاری بوت‌کمپ‌ها، دوره‌های تخصصی کارآفرینی و توانمندسازی تیم‌های استارتاپی و مدیران هلدینگ طبیعت.',
+        reporting: 'واحد صف آتی شرکت Nature Hub (هم‌سطح با سایر واحدهای آتی و بدون اولویت ترتیبی اجباری).',
+        team: 'وضعیت: جذب تیم در زمان راه‌اندازی واحد (آتی).'
+      },
+      studio: {
+        badge: 'واحد توسعه آتی · بدون تقدم و تأخر',
+        badgeClass: 'badge-future',
+        mode: 'default',
+        title: 'Nature Studio — استودیو خلق کسب‌وکار از صفر',
+        subtitle: 'Future Unit · Venture Building (51–80% Equity)',
+        mission: 'خلق کسب‌وکارهای جدید از صفر (Venture Building) در شکاف‌های استراتژیک صنعت غذا، کشاورزی و پخش با سهم مالکیت اکثریت ۵۱ تا ۸۰ درصد.',
+        reporting: 'واحد صف آتی شرکت Nature Hub (هم‌سطح با سایر واحدهای آتی و بدون اولویت ترتیبی اجباری).',
+        team: 'وضعیت: جذب تیم در زمان راه‌اندازی واحد (آتی).'
+      },
+      client: {
+        badge: 'واحد توسعه آتی · بدون تقدم و تأخر',
+        badgeClass: 'badge-future',
+        mode: 'default',
+        title: 'Venture Client — مشتری جسور و نوآوری باز',
+        subtitle: 'Future Unit · Open Innovation',
+        mission: 'خرید محصول یا اجرای پایلوت سریع از استارتاپ‌های بالغ بدون الزام به سهامداری و اتصال مستقیم آن‌ها به کارخانه‌ها و زنجیره تأمین هلدینگ طبیعت.',
+        reporting: 'واحد صف آتی شرکت Nature Hub (هم‌سطح با سایر واحدهای آتی و بدون اولویت ترتیبی اجباری).',
+        team: 'وضعیت: جذب تیم در زمان راه‌اندازی واحد (آتی).'
+      }
+    };
+
+    const groupFilterBtns = document.querySelectorAll('[data-filter]');
+    const hiringFilterBtns = document.querySelectorAll('[data-hiring]');
+    const toggleHolding = document.getElementById('toggle-holding');
+    const holdingSection = document.getElementById('holding-section');
+    const clickableNodes = document.querySelectorAll('.node-card');
+    const inspectorCard = document.getElementById('inspector-card');
+
+    let currentGroup = 'all';
+    let currentHiring = 'all';
+
+    function selectNode(id) {
+      const data = NODE_DATA[id];
+      if (!data) return;
+
+      clickableNodes.forEach(n => n.classList.remove('selected'));
+      const el = document.querySelector(`.node-card[data-id="${id}"]`);
+      if (el) el.classList.add('selected');
+
+      inspectorCard.classList.remove('staff-mode', 'holding-mode', 'advisory-mode');
+      if (data.mode === 'staff') inspectorCard.classList.add('staff-mode');
+      if (data.mode === 'holding') inspectorCard.classList.add('holding-mode');
+      if (data.mode === 'advisory') inspectorCard.classList.add('advisory-mode');
+
+      const badge = document.getElementById('detail-badge');
+      badge.textContent = data.badge;
+      badge.className = `badge ${data.badgeClass}`;
+
+      document.getElementById('detail-title').textContent = data.title;
+      document.getElementById('detail-subtitle').textContent = data.subtitle;
+      document.getElementById('detail-mission').textContent = data.mission;
+      document.getElementById('detail-reporting').textContent = data.reporting;
+      document.getElementById('detail-team').textContent = data.team;
+    }
+
+    function applyFilters() {
+      groupFilterBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.filter === currentGroup));
+      hiringFilterBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.hiring === currentHiring));
+
+      clickableNodes.forEach(node => {
+        const nodeGroup = node.dataset.group;
+        const nodeHiring = node.dataset.hiring;
+
+        // Top governance nodes stay visible unless hiring filter excludes them
+        const groupMatch = currentGroup === 'all' || !nodeGroup || nodeGroup === currentGroup;
+        const hiringMatch = currentHiring === 'all' || !nodeHiring || nodeHiring === currentHiring;
+
+        node.classList.toggle('node-dimmed', !(groupMatch && hiringMatch));
+      });
+    }
+
+    function focusNode(id) {
+      currentGroup = 'all';
+      currentHiring = 'all';
+      applyFilters();
+      selectNode(id);
+      document.getElementById('org-chart').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    clickableNodes.forEach(node => {
+      node.addEventListener('click', (e) => {
+        e.stopPropagation();
+        selectNode(node.dataset.id);
+      });
+    });
+
+    groupFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentGroup = btn.dataset.filter;
+        applyFilters();
+      });
+    });
+
+    hiringFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentHiring = btn.dataset.hiring;
+        applyFilters();
+      });
+    });
+
+    toggleHolding.addEventListener('change', () => {
+      holdingSection.style.display = toggleHolding.checked ? 'flex' : 'none';
+    });
+
+    // Default initial selection: CEO (Morteza Danesh)
+    selectNode('ceo');
+
+    // ==================== INTERACTIVE DRAG & DROP + AUTO-NUMBERING + LIVE EDIT ====================
+    const STORAGE_KEY = 'nature_hub_board_deck_state_v1';
+    const faDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+    function toFaNum(n) {
+      return String(n).replace(/\d/g, d => faDigits[Number(d)]);
+    }
+
+    let toastTimer = null;
+    function showSaveToast(msg = 'تغییرات با موفقیت ذخیره شد ✓') {
+      const toast = document.getElementById('save-toast');
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+    }
+
+    function updateHiringNumbers() {
+      const list = document.getElementById('hiring-priority-list');
+      if (!list) return;
+      Array.from(list.children).forEach((item, idx) => {
+        const badge = item.querySelector('.priority-rank-badge');
+        if (!badge) return;
+        const rank = idx + 1;
+        badge.textContent = `اولویت ${toFaNum(rank)}`;
+        badge.className = 'priority-rank-badge ' + (rank === 1 ? 'rank-1' : rank === 2 ? 'rank-2' : rank === 3 ? 'rank-3' : 'rank-other');
+      });
+    }
+
+    function updateRoadmapNumbers() {
+      ['roadmap-col-30', 'roadmap-col-60', 'roadmap-col-90'].forEach(colId => {
+        const col = document.getElementById(colId);
+        if (!col) return;
+        Array.from(col.children).forEach((box, idx) => {
+          const numEl = box.querySelector('.task-num-badge');
+          if (numEl) numEl.textContent = toFaNum(idx + 1);
+        });
+      });
+    }
+
+    function updateStpNumbers() {
+      const list = document.getElementById('stp-steps-list');
+      if (!list) return;
+      Array.from(list.children).forEach((card, idx) => {
+        const numEl = card.querySelector('.stp-step-num');
+        if (numEl) numEl.textContent = `گام ${toFaNum(idx + 1)}`;
+      });
+    }
+
+    function saveState() {
+      try {
+        const state = {
+          hiring: Array.from(document.querySelectorAll('#hiring-priority-list > [data-card-id]')).map(el => el.dataset.cardId),
+          stp: Array.from(document.querySelectorAll('#stp-steps-list > [data-card-id]')).map(el => el.dataset.cardId),
+          roadmap: {
+            'roadmap-col-30': Array.from(document.querySelectorAll('#roadmap-col-30 > [data-card-id]')).map(el => el.dataset.cardId),
+            'roadmap-col-60': Array.from(document.querySelectorAll('#roadmap-col-60 > [data-card-id]')).map(el => el.dataset.cardId),
+            'roadmap-col-90': Array.from(document.querySelectorAll('#roadmap-col-90 > [data-card-id]')).map(el => el.dataset.cardId)
+          },
+          texts: {}
+        };
+        document.querySelectorAll('[data-editable]').forEach((el, idx) => {
+          state.texts[idx] = el.innerHTML;
+        });
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const state = JSON.parse(raw);
+
+        if (state.hiring) {
+          const list = document.getElementById('hiring-priority-list');
+          state.hiring.forEach(id => {
+            const el = document.querySelector(`[data-card-id="${id}"]`);
+            if (el && list) list.appendChild(el);
+          });
+        }
+        if (state.stp) {
+          const list = document.getElementById('stp-steps-list');
+          state.stp.forEach(id => {
+            const el = document.querySelector(`[data-card-id="${id}"]`);
+            if (el && list) list.appendChild(el);
+          });
+        }
+        if (state.roadmap) {
+          Object.entries(state.roadmap).forEach(([colId, ids]) => {
+            const col = document.getElementById(colId);
+            if (!col) return;
+            ids.forEach(id => {
+              const el = document.querySelector(`[data-card-id="${id}"]`);
+              if (el) col.appendChild(el);
+            });
+          });
+        }
+        if (state.texts) {
+          document.querySelectorAll('[data-editable]').forEach((el, idx) => {
+            if (state.texts[idx] !== undefined) el.innerHTML = state.texts[idx];
+          });
+        }
+      } catch (e) {}
+    }
+
+    let draggedEl = null;
+    let draggedGroup = null;
+
+    function getDragAfterElement(container, y, x, isGrid) {
+      const siblings = Array.from(container.querySelectorAll('.drag-card:not(.is-dragging)'));
+      return siblings.reduce((closest, child) => {
+        const box = child.getBoundingClientRect();
+        const offset = isGrid
+          ? (box.left + box.width / 2 - x)
+          : (y - box.top - box.height / 2);
+        if (isGrid) {
+          if (offset < 0 && offset > closest.offset) return { offset, element: child };
+        } else {
+          if (offset < 0 && offset > closest.offset) return { offset, element: child };
+        }
+        return closest;
+      }, { offset: Number.NEGATIVE_INFINITY, element: null }).element;
+    }
+
+    function initDragAndDrop() {
+      document.querySelectorAll('.drag-card').forEach(card => {
+        card.addEventListener('dragstart', (e) => {
+          if (document.body.classList.contains('live-edit-on')) {
+            e.preventDefault();
+            return;
+          }
+          draggedEl = card;
+          const parent = card.closest('[data-sortable-group]');
+          draggedGroup = parent ? parent.dataset.sortableGroup : null;
+          card.classList.add('is-dragging');
+          e.dataTransfer.effectAllowed = 'move';
+          e.dataTransfer.setData('text/plain', card.dataset.cardId || '');
+        });
+
+        card.addEventListener('dragend', () => {
+          card.classList.remove('is-dragging');
+          document.querySelectorAll('.drop-zone-active').forEach(z => z.classList.remove('drop-zone-active'));
+          updateHiringNumbers();
+          updateRoadmapNumbers();
+          updateStpNumbers();
+          saveState();
+          showSaveToast('ترتیب جدید ذخیره شد ✓');
+          draggedEl = null;
+          draggedGroup = null;
+        });
+      });
+
+      document.querySelectorAll('[data-sortable-group]').forEach(zone => {
+        const isGrid = zone.id === 'stp-steps-list';
+        zone.addEventListener('dragover', (e) => {
+          if (!draggedEl || zone.dataset.sortableGroup !== draggedGroup) return;
+          e.preventDefault();
+          zone.classList.add('drop-zone-active');
+          const afterEl = getDragAfterElement(zone, e.clientY, e.clientX, isGrid);
+          if (afterEl == null) {
+            zone.appendChild(draggedEl);
+          } else {
+            zone.insertBefore(draggedEl, afterEl);
+          }
+        });
+
+        zone.addEventListener('dragleave', (e) => {
+          if (!zone.contains(e.relatedTarget)) {
+            zone.classList.remove('drop-zone-active');
+          }
+        });
+
+        zone.addEventListener('drop', (e) => {
+          e.preventDefault();
+          zone.classList.remove('drop-zone-active');
+        });
+      });
+    }
+
+    function toggleLiveEdit() {
+      const on = document.body.classList.toggle('live-edit-on');
+      const btn = document.getElementById('btn-live-edit');
+      btn.classList.toggle('btn-edit-active', on);
+      btn.textContent = on ? 'پایان ویرایش ✓' : 'ویرایش متن';
+
+      document.querySelectorAll('[data-editable]').forEach(el => {
+        el.contentEditable = on ? 'true' : 'false';
+      });
+      document.querySelectorAll('.drag-card').forEach(card => {
+        card.draggable = !on;
+      });
+
+      if (!on) {
+        saveState();
+        showSaveToast('متن‌های ویرایش‌شده ذخیره شد ✓');
+      } else {
+        showSaveToast('حالت ویرایش زنده فعال شد — روی هر متن کلیک کنید');
+      }
+    }
+
+    function resetBoardChanges() {
+      if (!confirm('آیا می‌خواهید تمام جابه‌جایی‌ها و ویرایش‌های متنی به حالت پیش‌فرض اولیه برگردد؟')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      location.reload();
+    }
+
+    loadState();
+    updateHiringNumbers();
+    updateRoadmapNumbers();
+    updateStpNumbers();
+    initDragAndDrop();
+  </script>
+</body>
+</html>
