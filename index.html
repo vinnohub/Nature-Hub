@@ -171,10 +171,38 @@
     .navbar-inner {
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 10px;
+      justify-content: space-between;
+      gap: 12px;
       padding: 10px 0;
       flex-wrap: wrap;
+    }
+
+    .last-updated-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: rgba(243, 190, 67, 0.12);
+      border: 1px solid rgba(243, 190, 67, 0.42);
+      color: #F6E6B4;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .last-updated-pill .dot-live {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #8EC038;
+      box-shadow: 0 0 8px rgba(142, 192, 56, 0.85);
+      flex-shrink: 0;
+    }
+
+    .last-updated-pill strong {
+      color: var(--tabiat-gold-bright);
+      font-weight: 800;
     }
 
     .brand-lockup {
@@ -2304,7 +2332,7 @@
   <!-- Sticky Section Navigation Bar (Moved Below Hero) -->
   <header class="navbar">
     <div class="container navbar-inner">
-      <nav class="nav-actions" style="justify-content:center;">
+      <nav class="nav-actions">
         <a href="#conceptual-model" class="btn-pill btn-outline-light">مدل مفهومی</a>
         <a href="#strategy" class="btn-pill btn-outline-light">استراتژی</a>
         <a href="#board-members" class="btn-pill btn-outline-light">هیئت‌مدیره</a>
@@ -2312,10 +2340,13 @@
         <a href="#staffing" class="btn-pill btn-outline-light">اولویت جذب</a>
         <a href="#stp-establishment" class="btn-pill btn-outline-light">استقرار در پارک</a>
         <a href="#roadmap" class="btn-pill btn-outline-light">نقشه ۹۰ روزه</a>
-        <button id="btn-live-edit" type="button" onclick="toggleLiveEdit()" class="btn-pill btn-outline-light" title="ویرایش مستقیم متن‌ها در جلسه">ویرایش متن</button>
-        <button type="button" onclick="resetBoardChanges()" class="btn-pill btn-outline-light" title="بازنشانی چیدمان و ویرایش‌ها به حالت اولیه">بازنشانی</button>
-        <button onclick="window.print()" class="btn-pill btn-primary">خروجی PDF</button>
       </nav>
+
+      <div class="last-updated-pill" title="تاریخ و ساعت آخرین به‌روزرسانی به وقت ایران">
+        <span class="dot-live" aria-hidden="true"></span>
+        <span>آخرین به‌روزرسانی:</span>
+        <strong id="last-updated-text" data-updated-iso="2026-12-14T18:38:00+03:30">۲۳ آذر ۱۴۰۵ · ۱۸:۳۸</strong>
+      </div>
     </div>
   </header>
 
@@ -4249,6 +4280,31 @@
       localStorage.removeItem(STORAGE_KEY);
       location.reload();
     }
+
+    // Render exact Persian Shamsi date & Tehran time for Last Updated badge
+    (function renderLastUpdatedShamsi() {
+      const el = document.getElementById('last-updated-text');
+      if (!el) return;
+      const iso = el.dataset.updatedIso;
+      if (!iso) return;
+      try {
+        const dt = new Date(iso);
+        if (isNaN(dt.getTime())) return;
+        const datePart = new Intl.DateTimeFormat('fa-IR-u-ca-persian', {
+          timeZone: 'Asia/Tehran',
+          day: 'numeric',
+          month: 'long',
+          year: 'numeric'
+        }).format(dt);
+        const timePart = new Intl.DateTimeFormat('fa-IR', {
+          timeZone: 'Asia/Tehran',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false
+        }).format(dt);
+        el.textContent = `${datePart} · ساعت ${timePart}`;
+      } catch (e) {}
+    })();
 
     loadState();
     updateHiringNumbers();
