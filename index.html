@@ -1031,6 +1031,26 @@
       flex-shrink: 0;
     }
 
+    .avatar-holding-vip {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 3px solid var(--tabiat-gold-bright);
+      box-shadow: 0 0 20px rgba(243, 190, 67, 0.48), 0 6px 16px rgba(0, 0, 0, 0.35);
+      flex-shrink: 0;
+    }
+
+    .vip-star-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--tabiat-gold-bright);
+      font-weight: 900;
+      filter: drop-shadow(0 2px 6px rgba(243, 190, 67, 0.45));
+    }
+
     /* Executive Board Section */
     .board-showcase-grid {
       display: grid;
@@ -2858,16 +2878,24 @@
               </div>
 
               <div class="holding-top-wrap">
-                <div id="node-holding-ceo" data-id="holdingCeo" data-hiring="filled" class="node-card node-holding-ceo">
-                  <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <div id="node-holding-ceo" data-id="holdingCeo" data-hiring="filled" class="node-card node-holding-ceo" style="padding:18px 24px;">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
                     <span class="badge badge-holding">هلدینگ مادر / مجمع عمومی</span>
-                    <span class="ltr" style="font-size:12px; font-weight:800; color:#F3BE43;">Tabiat Holding</span>
+                    <span class="vip-star-badge">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="#F3BE43" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+                      <span class="ltr" style="font-size:12.5px; font-weight:800; color:#F3BE43;">Tabiat Holding</span>
+                    </span>
                   </div>
-                  <h2>هیئت‌مدیره و مدیرعامل هلدینگ طبیعت</h2>
-                  <div class="person-pill-hero" style="margin-top:6px;">
-                    <img src="assets/board-4.jpg" alt="مهندس مختاریانی" class="avatar-hero" />
-                    <span class="name">مهندس مختاریانی</span>
-                    <span style="opacity:0.86; font-size:12px;">(مدیرعامل هلدینگ طبیعت سبز پارس کهن)</span>
+                  <div style="display:flex; align-items:center; justify-content:center; gap:16px; text-align:right;">
+                    <img src="assets/board-4.jpg" alt="مهندس مختاریانی" class="avatar-holding-vip" />
+                    <div>
+                      <h2 style="margin:0 0 4px 0; font-size:18.5px;">هیئت‌مدیره و مدیرعامل هلدینگ طبیعت</h2>
+                      <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#F3BE43" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+                        <span style="font-size:15px; font-weight:900; color:#F3BE43;">مهندس مختاریانی</span>
+                        <span style="font-size:12.5px; color:rgba(255,255,255,0.88);">(مدیرعامل هلدینگ طبیعت سبز پارس کهن)</span>
+                      </div>
+                    </div>
                   </div>
                 </div>
 
